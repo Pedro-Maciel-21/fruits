@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 80" preserveAspectRatio="xMidYMid slice">
+  <rect width="320" height="80" fill="#fff"/>
+  <path d="M120 30 L160 18 L200 30 V62 L160 74 L120 62 Z" fill="#f4a261"/>
+  <path d="M120 30 L160 42 L200 30 M160 42 V74" fill="none" stroke="#e08a43" stroke-width="2"/>
+  <rect x="150" y="26" width="18" height="10" fill="#fff" opacity=".8" transform="rotate(-10 159 31)"/>
+  <path d="M40 58 C70 50 95 52 124 56 L124 66 C95 68 70 68 40 66 Z" fill="#fbd9c8" stroke="#e76f51" stroke-width="2"/>
+  <path d="M280 58 C250 50 225 52 196 56 L196 66 C225 68 250 68 280 66 Z" fill="#fbd9c8" stroke="#e76f51" stroke-width="2"/>
+</svg>
