@@ -1,4 +1,4 @@
-# 🍎 Fruits — Sistema Web para Hortifrúti
+# Fruits — Sistema Web para Hortifrúti
 
 Projeto desenvolvido para a disciplina de **Engenharia de Software**, consistindo em uma aplicação web completa para um hortifrúti, com catálogo público de produtos, gerenciamento de carrinho com finalização de pedidos via WhatsApp e painel administrativo protegido para gestão de estoque e produtos.
 
@@ -8,9 +8,9 @@ Projeto desenvolvido para a disciplina de **Engenharia de Software**, consistind
 
 * **Aplicação em Produção (Vercel):** [Acessar Sistema Online](COLE_AQUI_O_LINK_DA_VERCEL)
 
-## 🎯 Funcionalidades
+## Funcionalidades
 
-### 🛒 Área Pública (Cliente)
+### Área Pública (Cliente)
 
 * **Catálogo Dinâmico:** Listagem de produtos disponíveis em tempo real, carregados diretamente do banco de dados.
 
@@ -20,7 +20,7 @@ Projeto desenvolvido para a disciplina de **Engenharia de Software**, consistind
 
 * **Páginas Institucionais:** Informações sobre a loja, serviços (entrega e retirada) e contato.
 
-### 🔐 Área Administrativa (Lojista)
+### Área Administrativa (Lojista)
 
 * **Autenticação Segura:** Login protegido com Supabase Auth e validação dupla via tabela `admins`.
 
@@ -28,7 +28,7 @@ Projeto desenvolvido para a disciplina de **Engenharia de Software**, consistind
 
 * **Gestão de Produtos (CRUD):** Cadastro, edição, controle de disponibilidade e exclusão de produtos no catálogo.
 
-## 🛠️ Tecnologias Utilizadas
+## Tecnologias Utilizadas
 
 * **Frontend & Backend:** [Next.js](https://nextjs.org/) (App Router) com TypeScript
 
@@ -42,7 +42,7 @@ Projeto desenvolvido para a disciplina de **Engenharia de Software**, consistind
 
 * **Hospedagem / Deploy:** [Vercel](https://vercel.com/)
 
-## 📂 Estrutura do Repositório
+## Estrutura do Repositório
 
 ```
 fruits/
@@ -61,7 +61,7 @@ fruits/
 └── README.md
 ```
 
-## 🚀 Como Executar o Projeto Localmente
+## Como Executar o Projeto Localmente
 
 ### Pré-requisitos
 
@@ -107,7 +107,7 @@ npm run dev
 
 Acesse a loja em `http://localhost:3000` e o painel administrativo em `http://localhost:3000/admin`.
 
-## 🧪 Testes (Unitários e Sistêmicos)
+## Testes (Unitários e Sistêmicos)
 
 O projeto conta com testes automatizados em duas camadas, utilizando **Vitest** para testes unitários e **Playwright** para testes sistêmicos (E2E).
 
@@ -138,7 +138,7 @@ npx vitest run --reporter=html
 npm run test:e2e
 ```
 
-## 👥 Equipe & Disciplina
+## Equipe & Disciplina
 
 * **Disciplina:** Engenharia de Software
 
