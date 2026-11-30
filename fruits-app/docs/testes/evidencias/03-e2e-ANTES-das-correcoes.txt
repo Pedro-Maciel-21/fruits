@@ -1,0 +1,960 @@
+[WebServer] (node:645) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:654) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:667) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 82 tests using 1 worker
+
+(node:680) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘   1 [chromium-desktop] › tests/e2e/01-catalogo.spec.ts:7:3 › Catálogo (RF004, RF005, RF006, RN003) › [RF004] o cliente acessa o catálogo pelo menu, sem fazer login (1.2s)
+(node:758) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   2 [chromium-desktop] › tests/e2e/01-catalogo.spec.ts:15:3 › Catálogo (RF004, RF005, RF006, RN003) › [RF005] cada produto mostra nome, preço em reais, foto e botão de adicionar (1.1s)
+  ✓   3 [chromium-desktop] › tests/e2e/01-catalogo.spec.ts:27:3 › Catálogo (RF004, RF005, RF006, RN003) › [RF005] preços dos 8 produtos conferem com o Figma (901ms)
+[WebServer] Error: Route "/admin/dashboard": Next.js encountered the unstable value `Date.now()` while prerendering.
+[WebServer] 
+[WebServer] This value can change between renders, so it must be either prerendered or computed later.
+[WebServer] 
+[WebServer] Ways to fix this:
+[WebServer]   - [dynamic] Render at request time by adding a dynamic data access (e.g. `await connection()`) before this call
+[WebServer]   - [cache] Prerender and cache the value with `"use cache"`
+[WebServer]   - [client] Render the value on the client with `"use client"`
+[WebServer]   - [measure] If the value is for telemetry, use a timing API such as `performance.now()`
+[WebServer] 
+[WebServer] Learn more: https://nextjs.org/docs/messages/blocking-prerender-current-time
+[WebServer]     at da.__loadSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:12946)
+[WebServer]     at async da._useSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:12344)
+[WebServer]     at async da._emitInitialSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:20176)
+  ✓   4 [chromium-desktop] › tests/e2e/01-catalogo.spec.ts:38:3 › Catálogo (RF004, RF005, RF006, RN003) › [RF006][RN003] produto indisponível não aparece no catálogo do cliente (2.4s)
+[WebServer] Error: Route "/admin/dashboard": Next.js encountered the unstable value `Date.now()` while prerendering.
+[WebServer] 
+[WebServer] This value can change between renders, so it must be either prerendered or computed later.
+[WebServer] 
+[WebServer] Ways to fix this:
+[WebServer]   - [dynamic] Render at request time by adding a dynamic data access (e.g. `await connection()`) before this call
+[WebServer]   - [cache] Prerender and cache the value with `"use cache"`
+[WebServer]   - [client] Render the value on the client with `"use client"`
+[WebServer]   - [measure] If the value is for telemetry, use a timing API such as `performance.now()`
+[WebServer] 
+[WebServer] Learn more: https://nextjs.org/docs/messages/blocking-prerender-current-time
+[WebServer]     at da.__loadSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:12946)
+[WebServer]     at async da._useSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:12344)
+[WebServer]     at async da._emitInitialSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:20176)
+  ✓   5 [chromium-desktop] › tests/e2e/01-catalogo.spec.ts:55:3 › Catálogo (RF004, RF005, RF006, RN003) › [RF006] ao mostrar de novo, o produto volta ao catálogo (2.6s)
+  ✓   6 [chromium-desktop] › tests/e2e/01-catalogo.spec.ts:66:3 › Catálogo (RF004, RF005, RF006, RN003) › [RF004] navegação: todas as páginas do Figma abrem e destacam o menu (3.6s)
+  ✓   7 [chromium-desktop] › tests/e2e/01-catalogo.spec.ts:81:3 › Catálogo (RF004, RF005, RF006, RN003) › a raiz / leva direto à loja (não existe login de cliente) (331ms)
+  ✓   8 [chromium-desktop] › tests/e2e/02-carrinho.spec.ts:10:3 › Carrinho (RF007, RF008, RF009, RF010) › [RF007] começa em 'Carrinho 0' e o contador sobe ao adicionar (1.4s)
+  ✓   9 [chromium-desktop] › tests/e2e/02-carrinho.spec.ts:18:3 › Carrinho (RF007, RF008, RF009, RF010) › [RF010] a revisão lista os itens e mostra o total (2 bananas + 1 maçã = R$ 20,88) (1.6s)
+  ✓  10 [chromium-desktop] › tests/e2e/02-carrinho.spec.ts:27:3 › Carrinho (RF007, RF008, RF009, RF010) › [RF008] botões + e − alteram a quantidade e o total é recalculado na hora (1.1s)
+  ✓  11 [chromium-desktop] › tests/e2e/02-carrinho.spec.ts:39:3 › Carrinho (RF007, RF008, RF009, RF010) › [RF008][RF009] diminuir até zero remove o item (1.0s)
+  ✓  12 [chromium-desktop] › tests/e2e/02-carrinho.spec.ts:47:3 › Carrinho (RF007, RF008, RF009, RF010) › [RF009] o ✕ remove o item inteiro e mantém os outros (1.5s)
+  ✓  13 [chromium-desktop] › tests/e2e/02-carrinho.spec.ts:58:3 › Carrinho (RF007, RF008, RF009, RF010) › [RF010] o carrinho continua ao navegar entre as páginas (1.6s)
+  ✓  14 [chromium-desktop] › tests/e2e/02-carrinho.spec.ts:67:3 › Carrinho (RF007, RF008, RF009, RF010) › [RF009] 'Limpar Sacola' esvazia o carrinho (1.1s)
+  ✓  15 [chromium-desktop] › tests/e2e/02-carrinho.spec.ts:75:3 › Carrinho (RF007, RF008, RF009, RF010) › fecha a sacola clicando fora dela (971ms)
+  ✓  16 [chromium-desktop] › tests/e2e/03-pedido.spec.ts:16:3 › Finalização do pedido (RF014, RF016, RF017, RF020, RF021, RNF008) › [RF021] antes de enviar, o cliente revisa itens, total e preenche o formulário (1.4s)
+  ✓  17 [chromium-desktop] › tests/e2e/03-pedido.spec.ts:22:3 › Finalização do pedido (RF014, RF016, RF017, RF020, RF021, RNF008) › [RF021] não deixa enviar sem o nome do cliente (1.5s)
+  ✓  18 [chromium-desktop] › tests/e2e/03-pedido.spec.ts:29:3 › Finalização do pedido (RF014, RF016, RF017, RF020, RF021, RNF008) › [RNF008] o pedido enviado contém cliente, itens, quantidades e total corretos (1.5s)
+  ✓  19 [chromium-desktop] › tests/e2e/03-pedido.spec.ts:40:3 › Finalização do pedido (RF014, RF016, RF017, RF020, RF021, RNF008) › [RNF008] acentos e emojis do pedido chegam íntegros (sem corromper) (1.6s)
+  ✓  20 [chromium-desktop] › tests/e2e/03-pedido.spec.ts:48:3 › Finalização do pedido (RF014, RF016, RF017, RF020, RF021, RNF008) › [RF014] sem endereço, o pedido é de retirada na loja (1.5s)
+  ✓  21 [chromium-desktop] › tests/e2e/03-pedido.spec.ts:54:3 › Finalização do pedido (RF014, RF016, RF017, RF020, RF021, RNF008) › [RF014] com endereço, o pedido é de entrega naquele endereço (1.6s)
+  ✓  22 [chromium-desktop] › tests/e2e/03-pedido.spec.ts:63:3 › Finalização do pedido (RF014, RF016, RF017, RF020, RF021, RNF008) › [RF016] o cliente escolhe entre PIX, Cartão e Dinheiro (PIX é o padrão) (1.5s)
+  ✓  23 [chromium-desktop] › tests/e2e/03-pedido.spec.ts:73:3 › Finalização do pedido (RF014, RF016, RF017, RF020, RF021, RNF008) › [RF020] pagamento com cartão no recebimento é registrado no pedido (1.6s)
+  ✓  24 [chromium-desktop] › tests/e2e/03-pedido.spec.ts:80:3 › Finalização do pedido (RF014, RF016, RF017, RF020, RF021, RNF008) › [RF017] o campo de troco só aparece para pagamento em dinheiro (1.5s)
+  ✓  25 [chromium-desktop] › tests/e2e/03-pedido.spec.ts:88:3 › Finalização do pedido (RF014, RF016, RF017, RF020, RF021, RNF008) › [RF017] o valor do troco vai no pedido (1.5s)
+[WebServer] Error: Route "/admin/dashboard": Next.js encountered the unstable value `Date.now()` while prerendering.
+[WebServer] 
+[WebServer] This value can change between renders, so it must be either prerendered or computed later.
+[WebServer] 
+[WebServer] Ways to fix this:
+[WebServer]   - [dynamic] Render at request time by adding a dynamic data access (e.g. `await connection()`) before this call
+[WebServer]   - [cache] Prerender and cache the value with `"use cache"`
+[WebServer]   - [client] Render the value on the client with `"use client"`
+[WebServer]   - [measure] If the value is for telemetry, use a timing API such as `performance.now()`
+[WebServer] 
+[WebServer] Learn more: https://nextjs.org/docs/messages/blocking-prerender-current-time
+[WebServer]     at da.__loadSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:12946)
+[WebServer]     at async da._useSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:12344)
+[WebServer]     at async da._emitInitialSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:20176)
+  ✓  26 [chromium-desktop] › tests/e2e/04-admin.spec.ts:16:3 › Login e logout do administrador (RF002, RF003) › [RF002] admin com e-mail e senha corretos entra no painel (1.3s)
+[WebServer] [login] Supabase Auth: 400 invalid_credentials Invalid login credentials
+  ✘  27 [chromium-desktop] › tests/e2e/04-admin.spec.ts:23:3 › Login e logout do administrador (RF002, RF003) › [RF002] senha errada mostra erro genérico e não cria sessão (837ms)
+(node:1218) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] [login] Supabase Auth: 400 invalid_credentials Invalid login credentials
+  ✘  28 [chromium-desktop] › tests/e2e/04-admin.spec.ts:30:3 › Login e logout do administrador (RF002, RF003) › [RF002] e-mail inexistente mostra a MESMA mensagem (não revela quem tem conta) (903ms)
+(node:1297) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] [login] Usuário autenticado, mas NÃO está na tabela public.admins.
+  ✘  29 [chromium-desktop] › tests/e2e/04-admin.spec.ts:35:3 › Login e logout do administrador (RF002, RF003) › [RF002] usuário comum (não admin) com senha certa NÃO entra e a sessão é encerrada (953ms)
+(node:1372) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  30 [chromium-desktop] › tests/e2e/04-admin.spec.ts:44:3 › Login e logout do administrador (RF002, RF003) › [RF002] abrir /admin/dashboard direto, sem login, volta para a tela de login (431ms)
+  ✓  31 [chromium-desktop] › tests/e2e/04-admin.spec.ts:50:3 › Login e logout do administrador (RF002, RF003) › [RF002] campos de e-mail e senha são obrigatórios e a senha fica oculta (964ms)
+[WebServer] Error: Route "/admin/dashboard": Next.js encountered the unstable value `Date.now()` while prerendering.
+[WebServer] 
+[WebServer] This value can change between renders, so it must be either prerendered or computed later.
+[WebServer] 
+[WebServer] Ways to fix this:
+[WebServer]   - [dynamic] Render at request time by adding a dynamic data access (e.g. `await connection()`) before this call
+[WebServer]   - [cache] Prerender and cache the value with `"use cache"`
+[WebServer]   - [client] Render the value on the client with `"use client"`
+[WebServer]   - [measure] If the value is for telemetry, use a timing API such as `performance.now()`
+[WebServer] 
+[WebServer] Learn more: https://nextjs.org/docs/messages/blocking-prerender-current-time
+[WebServer]     at da.__loadSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:12946)
+[WebServer]     at async da._useSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:12344)
+[WebServer]     at async da._emitInitialSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:20176)
+  ✓  32 [chromium-desktop] › tests/e2e/04-admin.spec.ts:59:3 › Login e logout do administrador (RF002, RF003) › [RF003] 'Sair' encerra a sessão e o painel deixa de abrir (1.5s)
+[WebServer] Error: Route "/admin/dashboard": Next.js encountered the unstable value `Date.now()` while prerendering.
+[WebServer] 
+[WebServer] This value can change between renders, so it must be either prerendered or computed later.
+[WebServer] 
+[WebServer] Ways to fix this:
+[WebServer]   - [dynamic] Render at request time by adding a dynamic data access (e.g. `await connection()`) before this call
+[WebServer]   - [cache] Prerender and cache the value with `"use cache"`
+[WebServer]   - [client] Render the value on the client with `"use client"`
+[WebServer]   - [measure] If the value is for telemetry, use a timing API such as `performance.now()`
+[WebServer] 
+[WebServer] Learn more: https://nextjs.org/docs/messages/blocking-prerender-current-time
+[WebServer]     at da.__loadSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:12946)
+[WebServer]     at async da._useSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:12344)
+[WebServer]     at async da._emitInitialSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:20176)
+  ✓  33 [chromium-desktop] › tests/e2e/04-admin.spec.ts:69:3 › Login e logout do administrador (RF002, RF003) › [RF003] depois de sair, o botão Voltar não reabre o painel (sem cache) (1.4s)
+[WebServer] Error: Route "/admin/dashboard": Next.js encountered the unstable value `Date.now()` while prerendering.
+[WebServer] 
+[WebServer] This value can change between renders, so it must be either prerendered or computed later.
+[WebServer] 
+[WebServer] Ways to fix this:
+[WebServer]   - [dynamic] Render at request time by adding a dynamic data access (e.g. `await connection()`) before this call
+[WebServer]   - [cache] Prerender and cache the value with `"use cache"`
+[WebServer]   - [client] Render the value on the client with `"use client"`
+[WebServer]   - [measure] If the value is for telemetry, use a timing API such as `performance.now()`
+[WebServer] 
+[WebServer] Learn more: https://nextjs.org/docs/messages/blocking-prerender-current-time
+[WebServer]     at da.__loadSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:12946)
+[WebServer]     at async da._useSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:12344)
+[WebServer]     at async da._emitInitialSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:20176)
+  ✘  34 [chromium-desktop] › tests/e2e/04-admin.spec.ts:85:3 › Gestão do catálogo pelo dono (RF023, RF024) › [RF023] cadastra produto com foto e ele aparece na loja com o preço certo (1.4s)
+(node:1511) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] Error: Route "/admin/dashboard": Next.js encountered the unstable value `Date.now()` while prerendering.
+[WebServer] 
+[WebServer] This value can change between renders, so it must be either prerendered or computed later.
+[WebServer] 
+[WebServer] Ways to fix this:
+[WebServer]   - [dynamic] Render at request time by adding a dynamic data access (e.g. `await connection()`) before this call
+[WebServer]   - [cache] Prerender and cache the value with `"use cache"`
+[WebServer]   - [client] Render the value on the client with `"use client"`
+[WebServer]   - [measure] If the value is for telemetry, use a timing API such as `performance.now()`
+[WebServer] 
+[WebServer] Learn more: https://nextjs.org/docs/messages/blocking-prerender-current-time
+[WebServer]     at da.__loadSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:12946)
+[WebServer]     at async da._useSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:12344)
+[WebServer]     at async da._emitInitialSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:20176)
+  ✘  35 [chromium-desktop] › tests/e2e/04-admin.spec.ts:95:3 › Gestão do catálogo pelo dono (RF023, RF024) › [RF023] produto novo nasce disponível e aparece no catálogo do cliente (1.4s)
+(node:1588) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] Error: Route "/admin/dashboard": Next.js encountered the unstable value `Date.now()` while prerendering.
+[WebServer] 
+[WebServer] This value can change between renders, so it must be either prerendered or computed later.
+[WebServer] 
+[WebServer] Ways to fix this:
+[WebServer]   - [dynamic] Render at request time by adding a dynamic data access (e.g. `await connection()`) before this call
+[WebServer]   - [cache] Prerender and cache the value with `"use cache"`
+[WebServer]   - [client] Render the value on the client with `"use client"`
+[WebServer]   - [measure] If the value is for telemetry, use a timing API such as `performance.now()`
+[WebServer] 
+[WebServer] Learn more: https://nextjs.org/docs/messages/blocking-prerender-current-time
+[WebServer]     at da.__loadSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:12946)
+[WebServer]     at async da._useSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:12344)
+[WebServer]     at async da._emitInitialSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:20176)
+  ✘  36 [chromium-desktop] › tests/e2e/04-admin.spec.ts:109:3 › Gestão do catálogo pelo dono (RF023, RF024) › [RF023] a foto enviada vai para o Storage (1.4s)
+(node:1670) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] Error: Route "/admin/dashboard": Next.js encountered the unstable value `Date.now()` while prerendering.
+[WebServer] 
+[WebServer] This value can change between renders, so it must be either prerendered or computed later.
+[WebServer] 
+[WebServer] Ways to fix this:
+[WebServer]   - [dynamic] Render at request time by adding a dynamic data access (e.g. `await connection()`) before this call
+[WebServer]   - [cache] Prerender and cache the value with `"use cache"`
+[WebServer]   - [client] Render the value on the client with `"use client"`
+[WebServer]   - [measure] If the value is for telemetry, use a timing API such as `performance.now()`
+[WebServer] 
+[WebServer] Learn more: https://nextjs.org/docs/messages/blocking-prerender-current-time
+[WebServer]     at da.__loadSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:12946)
+[WebServer]     at async da._useSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:12344)
+[WebServer]     at async da._emitInitialSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:20176)
+  ✘  37 [chromium-desktop] › tests/e2e/04-admin.spec.ts:116:3 › Gestão do catálogo pelo dono (RF023, RF024) › [RF023] cadastra sem foto e a loja mostra o ícone no lugar (1.4s)
+(node:1752) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] Error: Route "/admin/dashboard": Next.js encountered the unstable value `Date.now()` while prerendering.
+[WebServer] 
+[WebServer] This value can change between renders, so it must be either prerendered or computed later.
+[WebServer] 
+[WebServer] Ways to fix this:
+[WebServer]   - [dynamic] Render at request time by adding a dynamic data access (e.g. `await connection()`) before this call
+[WebServer]   - [cache] Prerender and cache the value with `"use cache"`
+[WebServer]   - [client] Render the value on the client with `"use client"`
+[WebServer]   - [measure] If the value is for telemetry, use a timing API such as `performance.now()`
+[WebServer] 
+[WebServer] Learn more: https://nextjs.org/docs/messages/blocking-prerender-current-time
+[WebServer]     at da.__loadSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:12946)
+[WebServer]     at async da._useSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:12344)
+[WebServer]     at async da._emitInitialSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:20176)
+  ✓  38 [chromium-desktop] › tests/e2e/04-admin.spec.ts:126:3 › Gestão do catálogo pelo dono (RF023, RF024) › [RF023] editar: muda nome e preço (1.7s)
+[WebServer] Error: Route "/admin/dashboard": Next.js encountered the unstable value `Date.now()` while prerendering.
+[WebServer] 
+[WebServer] This value can change between renders, so it must be either prerendered or computed later.
+[WebServer] 
+[WebServer] Ways to fix this:
+[WebServer]   - [dynamic] Render at request time by adding a dynamic data access (e.g. `await connection()`) before this call
+[WebServer]   - [cache] Prerender and cache the value with `"use cache"`
+[WebServer]   - [client] Render the value on the client with `"use client"`
+[WebServer]   - [measure] If the value is for telemetry, use a timing API such as `performance.now()`
+[WebServer] 
+[WebServer] Learn more: https://nextjs.org/docs/messages/blocking-prerender-current-time
+[WebServer]     at da.__loadSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:12946)
+[WebServer]     at async da._useSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:12344)
+[WebServer]     at async da._emitInitialSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:20176)
+  ✘  39 [chromium-desktop] › tests/e2e/04-admin.spec.ts:137:3 › Gestão do catálogo pelo dono (RF023, RF024) › [RF023] editar com nova foto troca a imagem e apaga a antiga do Storage (1.2s)
+(node:1847) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] Error: Route "/admin/dashboard": Next.js encountered the unstable value `Date.now()` while prerendering.
+[WebServer] 
+[WebServer] This value can change between renders, so it must be either prerendered or computed later.
+[WebServer] 
+[WebServer] Ways to fix this:
+[WebServer]   - [dynamic] Render at request time by adding a dynamic data access (e.g. `await connection()`) before this call
+[WebServer]   - [cache] Prerender and cache the value with `"use cache"`
+[WebServer]   - [client] Render the value on the client with `"use client"`
+[WebServer]   - [measure] If the value is for telemetry, use a timing API such as `performance.now()`
+[WebServer] 
+[WebServer] Learn more: https://nextjs.org/docs/messages/blocking-prerender-current-time
+[WebServer]     at da.__loadSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:12946)
+[WebServer]     at async da._useSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:12344)
+[WebServer]     at async da._emitInitialSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:20176)
+  ✓  40 [chromium-desktop] › tests/e2e/04-admin.spec.ts:148:3 › Gestão do catálogo pelo dono (RF023, RF024) › [RF024] 'Ocultar' indisponibiliza o produto e 'Mostrar' reativa (1.6s)
+[WebServer] Error: Route "/admin/dashboard": Next.js encountered the unstable value `Date.now()` while prerendering.
+[WebServer] 
+[WebServer] This value can change between renders, so it must be either prerendered or computed later.
+[WebServer] 
+[WebServer] Ways to fix this:
+[WebServer]   - [dynamic] Render at request time by adding a dynamic data access (e.g. `await connection()`) before this call
+[WebServer]   - [cache] Prerender and cache the value with `"use cache"`
+[WebServer]   - [client] Render the value on the client with `"use client"`
+[WebServer]   - [measure] If the value is for telemetry, use a timing API such as `performance.now()`
+[WebServer] 
+[WebServer] Learn more: https://nextjs.org/docs/messages/blocking-prerender-current-time
+[WebServer]     at da.__loadSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:12946)
+[WebServer]     at async da._useSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:12344)
+[WebServer]     at async da._emitInitialSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:20176)
+  ✘  41 [chromium-desktop] › tests/e2e/04-admin.spec.ts:158:3 › Gestão do catálogo pelo dono (RF023, RF024) › remover: pede confirmação, apaga o produto e a foto (1.3s)
+(node:1943) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] Error: Route "/admin/dashboard": Next.js encountered the unstable value `Date.now()` while prerendering.
+[WebServer] 
+[WebServer] This value can change between renders, so it must be either prerendered or computed later.
+[WebServer] 
+[WebServer] Ways to fix this:
+[WebServer]   - [dynamic] Render at request time by adding a dynamic data access (e.g. `await connection()`) before this call
+[WebServer]   - [cache] Prerender and cache the value with `"use cache"`
+[WebServer]   - [client] Render the value on the client with `"use client"`
+[WebServer]   - [measure] If the value is for telemetry, use a timing API such as `performance.now()`
+[WebServer] 
+[WebServer] Learn more: https://nextjs.org/docs/messages/blocking-prerender-current-time
+[WebServer]     at da.__loadSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:12946)
+[WebServer]     at async da._useSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:12344)
+[WebServer]     at async da._emitInitialSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:20176)
+  ✘  42 [chromium-desktop] › tests/e2e/04-admin.spec.ts:177:3 › Gestão do catálogo pelo dono (RF023, RF024) › [RF023] o servidor rejeita preço vazio mesmo se a validação do navegador for burlada (1.6s)
+(node:2027) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] Error: Route "/admin/dashboard": Next.js encountered the unstable value `Date.now()` while prerendering.
+[WebServer] 
+[WebServer] This value can change between renders, so it must be either prerendered or computed later.
+[WebServer] 
+[WebServer] Ways to fix this:
+[WebServer]   - [dynamic] Render at request time by adding a dynamic data access (e.g. `await connection()`) before this call
+[WebServer]   - [cache] Prerender and cache the value with `"use cache"`
+[WebServer]   - [client] Render the value on the client with `"use client"`
+[WebServer]   - [measure] If the value is for telemetry, use a timing API such as `performance.now()`
+[WebServer] 
+[WebServer] Learn more: https://nextjs.org/docs/messages/blocking-prerender-current-time
+[WebServer]     at da.__loadSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:12946)
+[WebServer]     at async da._useSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:12344)
+[WebServer]     at async da._emitInitialSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:20176)
+  ✘  43 [chromium-desktop] › tests/e2e/04-admin.spec.ts:186:3 › Gestão do catálogo pelo dono (RF023, RF024) › [RF023] o servidor rejeita nome em branco mesmo burlando o navegador (1.6s)
+(node:2110) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] Error: Route "/admin/dashboard": Next.js encountered the unstable value `Date.now()` while prerendering.
+[WebServer] 
+[WebServer] This value can change between renders, so it must be either prerendered or computed later.
+[WebServer] 
+[WebServer] Ways to fix this:
+[WebServer]   - [dynamic] Render at request time by adding a dynamic data access (e.g. `await connection()`) before this call
+[WebServer]   - [cache] Prerender and cache the value with `"use cache"`
+[WebServer]   - [client] Render the value on the client with `"use client"`
+[WebServer]   - [measure] If the value is for telemetry, use a timing API such as `performance.now()`
+[WebServer] 
+[WebServer] Learn more: https://nextjs.org/docs/messages/blocking-prerender-current-time
+[WebServer]     at da.__loadSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:12946)
+[WebServer]     at async da._useSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:12344)
+[WebServer]     at async da._emitInitialSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:20176)
+  ✘  44 [chromium-desktop] › tests/e2e/04-admin.spec.ts:196:3 › Gestão do catálogo pelo dono (RF023, RF024) › [RF023] arquivo de texto disfarçado de .jpg é recusado (1.6s)
+(node:2194) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] Error: Route "/admin/dashboard": Next.js encountered the unstable value `Date.now()` while prerendering.
+[WebServer] 
+[WebServer] This value can change between renders, so it must be either prerendered or computed later.
+[WebServer] 
+[WebServer] Ways to fix this:
+[WebServer]   - [dynamic] Render at request time by adding a dynamic data access (e.g. `await connection()`) before this call
+[WebServer]   - [cache] Prerender and cache the value with `"use cache"`
+[WebServer]   - [client] Render the value on the client with `"use client"`
+[WebServer]   - [measure] If the value is for telemetry, use a timing API such as `performance.now()`
+[WebServer] 
+[WebServer] Learn more: https://nextjs.org/docs/messages/blocking-prerender-current-time
+[WebServer]     at da.__loadSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:12946)
+[WebServer]     at async da._useSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:12344)
+[WebServer]     at async da._emitInitialSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:20176)
+  ✘  45 [chromium-desktop] › tests/e2e/04-admin.spec.ts:208:3 › Gestão do catálogo pelo dono (RF023, RF024) › [RF023] após um erro de validação, o que o dono digitou NÃO some do formulário (1.5s)
+(node:2274) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] Error: Route "/admin/dashboard": Next.js encountered the unstable value `Date.now()` while prerendering.
+[WebServer] 
+[WebServer] This value can change between renders, so it must be either prerendered or computed later.
+[WebServer] 
+[WebServer] Ways to fix this:
+[WebServer]   - [dynamic] Render at request time by adding a dynamic data access (e.g. `await connection()`) before this call
+[WebServer]   - [cache] Prerender and cache the value with `"use cache"`
+[WebServer]   - [client] Render the value on the client with `"use client"`
+[WebServer]   - [measure] If the value is for telemetry, use a timing API such as `performance.now()`
+[WebServer] 
+[WebServer] Learn more: https://nextjs.org/docs/messages/blocking-prerender-current-time
+[WebServer]     at da.__loadSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:12946)
+[WebServer]     at async da._useSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:12344)
+[WebServer]     at async da._emitInitialSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:20176)
+  ✘  46 [chromium-desktop] › tests/e2e/04-admin.spec.ts:218:3 › Gestão do catálogo pelo dono (RF023, RF024) › segurança: nome com HTML/script é exibido como texto e não executa (XSS) (1.5s)
+(node:2358) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  47 [chromium-desktop] › tests/e2e/04-admin.spec.ts:233:3 › Banco protegido contra acesso direto (RLS) › visitante anônimo não consegue inserir, alterar nem apagar produtos pela API (55ms)
+      /loja: goto=178ms | DOMContentLoaded=64ms | load=168ms
+  ✓  48 [chromium-desktop] › tests/e2e/05-nao-funcionais.spec.ts:14:5 › RNF002 - Tempo de carregamento (até 3 s) › [RNF002] /loja carrega em até 3 segundos (489ms)
+      /loja/produtos: goto=224ms | DOMContentLoaded=160ms | load=216ms
+  ✓  49 [chromium-desktop] › tests/e2e/05-nao-funcionais.spec.ts:14:5 › RNF002 - Tempo de carregamento (até 3 s) › [RNF002] /loja/produtos carrega em até 3 segundos (462ms)
+      /loja/sobre: goto=160ms | DOMContentLoaded=89ms | load=153ms
+  ✓  50 [chromium-desktop] › tests/e2e/05-nao-funcionais.spec.ts:14:5 › RNF002 - Tempo de carregamento (até 3 s) › [RNF002] /loja/sobre carrega em até 3 segundos (377ms)
+      /loja/servicos: goto=159ms | DOMContentLoaded=148ms | load=148ms
+  ✓  51 [chromium-desktop] › tests/e2e/05-nao-funcionais.spec.ts:14:5 › RNF002 - Tempo de carregamento (até 3 s) › [RNF002] /loja/servicos carrega em até 3 segundos (370ms)
+      /loja/contato: goto=168ms | DOMContentLoaded=59ms | load=162ms
+  ✓  52 [chromium-desktop] › tests/e2e/05-nao-funcionais.spec.ts:14:5 › RNF002 - Tempo de carregamento (até 3 s) › [RNF002] /loja/contato carrega em até 3 segundos (383ms)
+      /admin: goto=238ms | DOMContentLoaded=147ms | load=232ms
+  ✓  53 [chromium-desktop] › tests/e2e/05-nao-funcionais.spec.ts:14:5 › RNF002 - Tempo de carregamento (até 3 s) › [RNF002] /admin carrega em até 3 segundos (367ms)
+  ✓  54 [chromium-desktop] › tests/e2e/05-nao-funcionais.spec.ts:38:7 › RNF006 - Responsividade › [RNF006] /loja sem rolagem horizontal em celular (360px) (949ms)
+  ✓  55 [chromium-desktop] › tests/e2e/05-nao-funcionais.spec.ts:38:7 › RNF006 - Responsividade › [RNF006] /loja/produtos sem rolagem horizontal em celular (360px) (1.1s)
+  ✓  56 [chromium-desktop] › tests/e2e/05-nao-funcionais.spec.ts:38:7 › RNF006 - Responsividade › [RNF006] /loja/sobre sem rolagem horizontal em celular (360px) (998ms)
+  ✓  57 [chromium-desktop] › tests/e2e/05-nao-funcionais.spec.ts:38:7 › RNF006 - Responsividade › [RNF006] /loja/servicos sem rolagem horizontal em celular (360px) (985ms)
+  ✓  58 [chromium-desktop] › tests/e2e/05-nao-funcionais.spec.ts:38:7 › RNF006 - Responsividade › [RNF006] /loja/contato sem rolagem horizontal em celular (360px) (956ms)
+  ✓  59 [chromium-desktop] › tests/e2e/05-nao-funcionais.spec.ts:52:5 › RNF006 - Responsividade › [RNF006] sacola (modal) cabe na tela em celular (1.5s)
+[WebServer] Error: Route "/admin/dashboard": Next.js encountered the unstable value `Date.now()` while prerendering.
+[WebServer] 
+[WebServer] This value can change between renders, so it must be either prerendered or computed later.
+[WebServer] 
+[WebServer] Ways to fix this:
+[WebServer]   - [dynamic] Render at request time by adding a dynamic data access (e.g. `await connection()`) before this call
+[WebServer]   - [cache] Prerender and cache the value with `"use cache"`
+[WebServer]   - [client] Render the value on the client with `"use client"`
+[WebServer]   - [measure] If the value is for telemetry, use a timing API such as `performance.now()`
+[WebServer] 
+[WebServer] Learn more: https://nextjs.org/docs/messages/blocking-prerender-current-time
+[WebServer]     at da.__loadSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:12946)
+[WebServer]     at async da._useSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:12344)
+[WebServer]     at async da._emitInitialSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:20176)
+  ✓  60 [chromium-desktop] › tests/e2e/05-nao-funcionais.spec.ts:63:5 › RNF006 - Responsividade › [RNF006] painel admin sem rolagem horizontal em celular (972ms)
+  ✓  61 [chromium-desktop] › tests/e2e/05-nao-funcionais.spec.ts:38:7 › RNF006 - Responsividade › [RNF006] /loja sem rolagem horizontal em tablet (768px) (949ms)
+  ✓  62 [chromium-desktop] › tests/e2e/05-nao-funcionais.spec.ts:38:7 › RNF006 - Responsividade › [RNF006] /loja/produtos sem rolagem horizontal em tablet (768px) (1.1s)
+  ✓  63 [chromium-desktop] › tests/e2e/05-nao-funcionais.spec.ts:38:7 › RNF006 - Responsividade › [RNF006] /loja/sobre sem rolagem horizontal em tablet (768px) (931ms)
+  ✓  64 [chromium-desktop] › tests/e2e/05-nao-funcionais.spec.ts:38:7 › RNF006 - Responsividade › [RNF006] /loja/servicos sem rolagem horizontal em tablet (768px) (996ms)
+  ✓  65 [chromium-desktop] › tests/e2e/05-nao-funcionais.spec.ts:38:7 › RNF006 - Responsividade › [RNF006] /loja/contato sem rolagem horizontal em tablet (768px) (949ms)
+  ✓  66 [chromium-desktop] › tests/e2e/05-nao-funcionais.spec.ts:52:5 › RNF006 - Responsividade › [RNF006] sacola (modal) cabe na tela em tablet (1.5s)
+[WebServer] Error: Route "/admin/dashboard": Next.js encountered the unstable value `Date.now()` while prerendering.
+[WebServer] 
+[WebServer] This value can change between renders, so it must be either prerendered or computed later.
+[WebServer] 
+[WebServer] Ways to fix this:
+[WebServer]   - [dynamic] Render at request time by adding a dynamic data access (e.g. `await connection()`) before this call
+[WebServer]   - [cache] Prerender and cache the value with `"use cache"`
+[WebServer]   - [client] Render the value on the client with `"use client"`
+[WebServer]   - [measure] If the value is for telemetry, use a timing API such as `performance.now()`
+[WebServer] 
+[WebServer] Learn more: https://nextjs.org/docs/messages/blocking-prerender-current-time
+[WebServer]     at da.__loadSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:12946)
+[WebServer]     at async da._useSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:12344)
+[WebServer]     at async da._emitInitialSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:20176)
+  ✓  67 [chromium-desktop] › tests/e2e/05-nao-funcionais.spec.ts:63:5 › RNF006 - Responsividade › [RNF006] painel admin sem rolagem horizontal em tablet (997ms)
+  ✓  68 [chromium-desktop] › tests/e2e/05-nao-funcionais.spec.ts:38:7 › RNF006 - Responsividade › [RNF006] /loja sem rolagem horizontal em desktop (1280px) (948ms)
+  ✓  69 [chromium-desktop] › tests/e2e/05-nao-funcionais.spec.ts:38:7 › RNF006 - Responsividade › [RNF006] /loja/produtos sem rolagem horizontal em desktop (1280px) (1.0s)
+  ✓  70 [chromium-desktop] › tests/e2e/05-nao-funcionais.spec.ts:38:7 › RNF006 - Responsividade › [RNF006] /loja/sobre sem rolagem horizontal em desktop (1280px) (951ms)
+  ✓  71 [chromium-desktop] › tests/e2e/05-nao-funcionais.spec.ts:38:7 › RNF006 - Responsividade › [RNF006] /loja/servicos sem rolagem horizontal em desktop (1280px) (1.0s)
+  ✓  72 [chromium-desktop] › tests/e2e/05-nao-funcionais.spec.ts:38:7 › RNF006 - Responsividade › [RNF006] /loja/contato sem rolagem horizontal em desktop (1280px) (931ms)
+  ✓  73 [chromium-desktop] › tests/e2e/05-nao-funcionais.spec.ts:52:5 › RNF006 - Responsividade › [RNF006] sacola (modal) cabe na tela em desktop (1.5s)
+[WebServer] Error: Route "/admin/dashboard": Next.js encountered the unstable value `Date.now()` while prerendering.
+[WebServer] 
+[WebServer] This value can change between renders, so it must be either prerendered or computed later.
+[WebServer] 
+[WebServer] Ways to fix this:
+[WebServer]   - [dynamic] Render at request time by adding a dynamic data access (e.g. `await connection()`) before this call
+[WebServer]   - [cache] Prerender and cache the value with `"use cache"`
+[WebServer]   - [client] Render the value on the client with `"use client"`
+[WebServer]   - [measure] If the value is for telemetry, use a timing API such as `performance.now()`
+[WebServer] 
+[WebServer] Learn more: https://nextjs.org/docs/messages/blocking-prerender-current-time
+[WebServer]     at da.__loadSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:12946)
+[WebServer]     at async da._useSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:12344)
+[WebServer]     at async da._emitInitialSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:20176)
+  ✓  74 [chromium-desktop] › tests/e2e/05-nao-funcionais.spec.ts:63:5 › RNF006 - Responsividade › [RNF006] painel admin sem rolagem horizontal em desktop (898ms)
+  ✓  75 [chromium-desktop] › tests/e2e/05-nao-funcionais.spec.ts:73:3 › RNF006 - Responsividade › [RNF006] no celular o catálogo vira 1 coluna; no desktop, 4 colunas (1.1s)
+  ✓  76 [chromium-desktop] › tests/e2e/05-nao-funcionais.spec.ts:86:3 › RNF007 - Segurança da comunicação › [RNF007] força HTTPS futuro (HSTS) e demais cabeçalhos de segurança (85ms)
+  ✓  77 [chromium-desktop] › tests/e2e/05-nao-funcionais.spec.ts:98:3 › RNF007 - Segurança da comunicação › [RNF007] páginas do admin nunca ficam em cache (13ms)
+[WebServer] Error: Route "/admin/dashboard": Next.js encountered the unstable value `Date.now()` while prerendering.
+[WebServer] 
+[WebServer] This value can change between renders, so it must be either prerendered or computed later.
+[WebServer] 
+[WebServer] Ways to fix this:
+[WebServer]   - [dynamic] Render at request time by adding a dynamic data access (e.g. `await connection()`) before this call
+[WebServer]   - [cache] Prerender and cache the value with `"use cache"`
+[WebServer]   - [client] Render the value on the client with `"use client"`
+[WebServer]   - [measure] If the value is for telemetry, use a timing API such as `performance.now()`
+[WebServer] 
+[WebServer] Learn more: https://nextjs.org/docs/messages/blocking-prerender-current-time
+[WebServer]     at da.__loadSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:12946)
+[WebServer]     at async da._useSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:12344)
+[WebServer]     at async da._emitInitialSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:20176)
+  ✓  78 [chromium-desktop] › tests/e2e/05-nao-funcionais.spec.ts:102:3 › RNF007 - Segurança da comunicação › [RNF007] o navegador nunca fala direto com o banco (só o servidor Next fala) (1.6s)
+[WebServer] Error: Route "/admin/dashboard": Next.js encountered the unstable value `Date.now()` while prerendering.
+[WebServer] 
+[WebServer] This value can change between renders, so it must be either prerendered or computed later.
+[WebServer] 
+[WebServer] Ways to fix this:
+[WebServer]   - [dynamic] Render at request time by adding a dynamic data access (e.g. `await connection()`) before this call
+[WebServer]   - [cache] Prerender and cache the value with `"use cache"`
+[WebServer]   - [client] Render the value on the client with `"use client"`
+[WebServer]   - [measure] If the value is for telemetry, use a timing API such as `performance.now()`
+[WebServer] 
+[WebServer] Learn more: https://nextjs.org/docs/messages/blocking-prerender-current-time
+[WebServer]     at da.__loadSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:12946)
+[WebServer]     at async da._useSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:12344)
+[WebServer]     at async da._emitInitialSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:20176)
+  ✘  79 [chromium-desktop] › tests/e2e/05-nao-funcionais.spec.ts:115:3 › RNF007 - Segurança da comunicação › [RNF007] cookie de sessão do admin é HttpOnly, SameSite e Secure em produção (889ms)
+(node:2852) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] Error: Route "/admin/dashboard": Next.js encountered the unstable value `Date.now()` while prerendering.
+[WebServer] 
+[WebServer] This value can change between renders, so it must be either prerendered or computed later.
+[WebServer] 
+[WebServer] Ways to fix this:
+[WebServer]   - [dynamic] Render at request time by adding a dynamic data access (e.g. `await connection()`) before this call
+[WebServer]   - [cache] Prerender and cache the value with `"use cache"`
+[WebServer]   - [client] Render the value on the client with `"use client"`
+[WebServer]   - [measure] If the value is for telemetry, use a timing API such as `performance.now()`
+[WebServer] 
+[WebServer] Learn more: https://nextjs.org/docs/messages/blocking-prerender-current-time
+[WebServer]     at da.__loadSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:12946)
+[WebServer]     at async da._useSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:12344)
+[WebServer]     at async da._emitInitialSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:20176)
+  ✓  80 [chromium-desktop] › tests/e2e/05-nao-funcionais.spec.ts:131:3 › RNF003 - Proteção de senhas › [RNF003] a senha digitada nunca aparece em cookies, HTML, localStorage ou sessionStorage (1.0s)
+[WebServer] Error: Route "/admin/dashboard": Next.js encountered the unstable value `Date.now()` while prerendering.
+[WebServer] 
+[WebServer] This value can change between renders, so it must be either prerendered or computed later.
+[WebServer] 
+[WebServer] Ways to fix this:
+[WebServer]   - [dynamic] Render at request time by adding a dynamic data access (e.g. `await connection()`) before this call
+[WebServer]   - [cache] Prerender and cache the value with `"use cache"`
+[WebServer]   - [client] Render the value on the client with `"use client"`
+[WebServer]   - [measure] If the value is for telemetry, use a timing API such as `performance.now()`
+[WebServer] 
+[WebServer] Learn more: https://nextjs.org/docs/messages/blocking-prerender-current-time
+[WebServer]     at da.__loadSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:12946)
+[WebServer]     at async da._useSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:12344)
+[WebServer]     at async da._emitInitialSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:20176)
+  ✓  81 [chromium-desktop] › tests/e2e/05-nao-funcionais.spec.ts:142:3 › RNF003 - Proteção de senhas › [RNF003] o campo de senha é do tipo password e a senha não vai na URL (849ms)
+  ✓  82 [chromium-desktop] › tests/e2e/05-nao-funcionais.spec.ts:153:3 › RNF003 - Proteção de senhas › [RNF003] o código do projeto não guarda senhas (nem tabela de senhas no schema) (11ms)
+
+
+  1) [chromium-desktop] › tests/e2e/01-catalogo.spec.ts:7:3 › Catálogo (RF004, RF005, RF006, RN003) › [RF004] o cliente acessa o catálogo pelo menu, sem fazer login 
+
+    Error: locator.click: Error: strict mode violation: getByRole('link', { name: 'Produtos' }) resolved to 2 elements:
+        1) <a href="/loja/produtos">Produtos</a> aka getByRole('link', { name: 'Produtos', exact: true })
+        2) <a class="fx-btn-pill" href="/loja/produtos">Ver nossos produtos</a> aka getByRole('link', { name: 'Ver nossos produtos' })
+
+    Call log:
+      - waiting for getByRole('link', { name: 'Produtos' })
+
+
+       7 |   test("[RF004] o cliente acessa o catálogo pelo menu, sem fazer login", async ({ page }) => {
+       8 |     await irPara(page, "/loja");
+    >  9 |     await page.getByRole("link", { name: "Produtos" }).click();
+         |                                                        ^
+      10 |     await expect(page).toHaveURL(/\/loja\/produtos$/);
+      11 |     await expect(page.getByRole("heading", { name: "Catálogo de Produtos" })).toBeVisible();
+      12 |     await expect(page.locator(".fx-card-produto")).toHaveCount(8);
+        at /home/claude/proj/fruits-app/tests/e2e/01-catalogo.spec.ts:9:56
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    docs/testes/e2e-artefatos/01-catalogo-Catálogo-RF004-b66ff-o-pelo-menu-sem-fazer-login-chromium-desktop/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: docs/testes/e2e-artefatos/01-catalogo-Catálogo-RF004-b66ff-o-pelo-menu-sem-fazer-login-chromium-desktop/error-context.md
+
+  2) [chromium-desktop] › tests/e2e/04-admin.spec.ts:23:3 › Login e logout do administrador (RF002, RF003) › [RF002] senha errada mostra erro genérico e não cria sessão 
+
+    Error: expect(locator).toHaveText(expected) failed
+
+    Locator: getByRole('alert')
+    Expected: "E-mail ou senha incorretos."
+    Error: strict mode violation: getByRole('alert') resolved to 2 elements:
+        1) <p role="alert">E-mail ou senha incorretos.</p> aka getByText('E-mail ou senha incorretos.')
+        2) <div role="alert" aria-live="assertive" id="__next-route-announcer__"></div> aka locator('[id="__next-route-announcer__"]')
+
+    Call log:
+      - Expect "toHaveText" getByRole('alert') with timeout 8000ms
+      - waiting for getByRole('alert')
+        - locator resolved to <div role="alert" aria-live="assertive" id="__next-route-announcer__"></div>
+        - unexpected value ""
+
+
+      23 |   test("[RF002] senha errada mostra erro genérico e não cria sessão", async ({ page, request }) => {
+      24 |     await loginAdmin(page, { email: ADMIN.email, senha: "errada123" });
+    > 25 |     await expect(page.getByRole("alert")).toHaveText("E-mail ou senha incorretos.");
+         |                                           ^
+      26 |     await expect(page).toHaveURL(/\/admin$/);
+      27 |     expect((await estadoDoBanco(request)).sessoes).toBe(0);
+      28 |   });
+        at /home/claude/proj/fruits-app/tests/e2e/04-admin.spec.ts:25:43
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    docs/testes/e2e-artefatos/04-admin-Login-e-logout-do-843a4--genérico-e-não-cria-sessão-chromium-desktop/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: docs/testes/e2e-artefatos/04-admin-Login-e-logout-do-843a4--genérico-e-não-cria-sessão-chromium-desktop/error-context.md
+
+  3) [chromium-desktop] › tests/e2e/04-admin.spec.ts:30:3 › Login e logout do administrador (RF002, RF003) › [RF002] e-mail inexistente mostra a MESMA mensagem (não revela quem tem conta) 
+
+    Error: expect(locator).toHaveText(expected) failed
+
+    Locator: getByRole('alert')
+    Expected: "E-mail ou senha incorretos."
+    Error: strict mode violation: getByRole('alert') resolved to 2 elements:
+        1) <p role="alert">E-mail ou senha incorretos.</p> aka getByText('E-mail ou senha incorretos.')
+        2) <div role="alert" aria-live="assertive" id="__next-route-announcer__"></div> aka locator('[id="__next-route-announcer__"]')
+
+    Call log:
+      - Expect "toHaveText" getByRole('alert') with timeout 8000ms
+      - waiting for getByRole('alert')
+        - locator resolved to <div role="alert" aria-live="assertive" id="__next-route-announcer__"></div>
+        - unexpected value ""
+
+
+      30 |   test("[RF002] e-mail inexistente mostra a MESMA mensagem (não revela quem tem conta)", async ({ page }) => {
+      31 |     await loginAdmin(page, { email: "ninguem@fruits.test", senha: "qualquer123" });
+    > 32 |     await expect(page.getByRole("alert")).toHaveText("E-mail ou senha incorretos.");
+         |                                           ^
+      33 |   });
+      34 |
+      35 |   test("[RF002] usuário comum (não admin) com senha certa NÃO entra e a sessão é encerrada", async ({ page, request }) => {
+        at /home/claude/proj/fruits-app/tests/e2e/04-admin.spec.ts:32:43
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    docs/testes/e2e-artefatos/04-admin-Login-e-logout-do-3ec79--não-revela-quem-tem-conta--chromium-desktop/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: docs/testes/e2e-artefatos/04-admin-Login-e-logout-do-3ec79--não-revela-quem-tem-conta--chromium-desktop/error-context.md
+
+  4) [chromium-desktop] › tests/e2e/04-admin.spec.ts:35:3 › Login e logout do administrador (RF002, RF003) › [RF002] usuário comum (não admin) com senha certa NÃO entra e a sessão é encerrada 
+
+    Error: expect(locator).toHaveText(expected) failed
+
+    Locator: getByRole('alert')
+    Expected: "E-mail ou senha incorretos."
+    Error: strict mode violation: getByRole('alert') resolved to 2 elements:
+        1) <p role="alert">E-mail ou senha incorretos.</p> aka getByText('E-mail ou senha incorretos.')
+        2) <div role="alert" aria-live="assertive" id="__next-route-announcer__"></div> aka locator('[id="__next-route-announcer__"]')
+
+    Call log:
+      - Expect "toHaveText" getByRole('alert') with timeout 8000ms
+      - waiting for getByRole('alert')
+        - locator resolved to <div role="alert" aria-live="assertive" id="__next-route-announcer__"></div>
+        - unexpected value ""
+
+
+      35 |   test("[RF002] usuário comum (não admin) com senha certa NÃO entra e a sessão é encerrada", async ({ page, request }) => {
+      36 |     await loginAdmin(page, CLIENTE);
+    > 37 |     await expect(page.getByRole("alert")).toHaveText("E-mail ou senha incorretos.");
+         |                                           ^
+      38 |     await expect(page).toHaveURL(/\/admin$/);
+      39 |     await page.goto("/admin/dashboard");
+      40 |     await expect(page).toHaveURL(/\/admin$/);
+        at /home/claude/proj/fruits-app/tests/e2e/04-admin.spec.ts:37:43
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    docs/testes/e2e-artefatos/04-admin-Login-e-logout-do-42db7-ntra-e-a-sessão-é-encerrada-chromium-desktop/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: docs/testes/e2e-artefatos/04-admin-Login-e-logout-do-42db7-ntra-e-a-sessão-é-encerrada-chromium-desktop/error-context.md
+
+  5) [chromium-desktop] › tests/e2e/04-admin.spec.ts:85:3 › Gestão do catálogo pelo dono (RF023, RF024) › [RF023] cadastra produto com foto e ele aparece na loja com o preço certo 
+
+    Error: page.fill: Error: Cannot type text into input[type=number]
+    Call log:
+      - waiting for locator('input[name="preco"]')
+        - locator resolved to <input min="0" value="" step="0.01" required="" name="preco" type="number" max="99999.99" placeholder="Preço (ex: 7.50)"/>
+        - fill("9,90")
+      - attempting fill action
+        - waiting for element to be visible, enabled and editable
+
+
+       8 | async function cadastrar(page: import("@playwright/test").Page, nome: string, preco: string, comFoto = true) {
+       9 |   await page.fill('input[name="nome"]', nome);
+    > 10 |   await page.fill('input[name="preco"]', preco);
+         |              ^
+      11 |   if (comFoto) await page.setInputFiles('input[name="imagem"]', { name: "foto.png", mimeType: "image/png", buffer: PNG });
+      12 |   await page.getByRole("button", { name: "Adicionar", exact: true }).click();
+      13 | }
+        at cadastrar (/home/claude/proj/fruits-app/tests/e2e/04-admin.spec.ts:10:14)
+        at /home/claude/proj/fruits-app/tests/e2e/04-admin.spec.ts:86:5
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    docs/testes/e2e-artefatos/04-admin-Gestão-do-catálog-c525f-e-na-loja-com-o-preço-certo-chromium-desktop/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: docs/testes/e2e-artefatos/04-admin-Gestão-do-catálog-c525f-e-na-loja-com-o-preço-certo-chromium-desktop/error-context.md
+
+  6) [chromium-desktop] › tests/e2e/04-admin.spec.ts:95:3 › Gestão do catálogo pelo dono (RF023, RF024) › [RF023] produto novo nasce disponível e aparece no catálogo do cliente 
+
+    Error: page.fill: Error: Cannot type text into input[type=number]
+    Call log:
+      - waiting for locator('input[name="preco"]')
+        - locator resolved to <input min="0" value="" step="0.01" required="" name="preco" type="number" max="99999.99" placeholder="Preço (ex: 7.50)"/>
+        - fill("9,90")
+      - attempting fill action
+        - waiting for element to be visible, enabled and editable
+
+
+       8 | async function cadastrar(page: import("@playwright/test").Page, nome: string, preco: string, comFoto = true) {
+       9 |   await page.fill('input[name="nome"]', nome);
+    > 10 |   await page.fill('input[name="preco"]', preco);
+         |              ^
+      11 |   if (comFoto) await page.setInputFiles('input[name="imagem"]', { name: "foto.png", mimeType: "image/png", buffer: PNG });
+      12 |   await page.getByRole("button", { name: "Adicionar", exact: true }).click();
+      13 | }
+        at cadastrar (/home/claude/proj/fruits-app/tests/e2e/04-admin.spec.ts:10:14)
+        at /home/claude/proj/fruits-app/tests/e2e/04-admin.spec.ts:97:5
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    docs/testes/e2e-artefatos/04-admin-Gestão-do-catálog-3460c-rece-no-catálogo-do-cliente-chromium-desktop/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: docs/testes/e2e-artefatos/04-admin-Gestão-do-catálog-3460c-rece-no-catálogo-do-cliente-chromium-desktop/error-context.md
+
+  7) [chromium-desktop] › tests/e2e/04-admin.spec.ts:109:3 › Gestão do catálogo pelo dono (RF023, RF024) › [RF023] a foto enviada vai para o Storage 
+
+    Error: page.fill: Error: Cannot type text into input[type=number]
+    Call log:
+      - waiting for locator('input[name="preco"]')
+        - locator resolved to <input min="0" value="" step="0.01" required="" name="preco" type="number" max="99999.99" placeholder="Preço (ex: 7.50)"/>
+        - fill("9,90")
+      - attempting fill action
+        - waiting for element to be visible, enabled and editable
+
+
+       8 | async function cadastrar(page: import("@playwright/test").Page, nome: string, preco: string, comFoto = true) {
+       9 |   await page.fill('input[name="nome"]', nome);
+    > 10 |   await page.fill('input[name="preco"]', preco);
+         |              ^
+      11 |   if (comFoto) await page.setInputFiles('input[name="imagem"]', { name: "foto.png", mimeType: "image/png", buffer: PNG });
+      12 |   await page.getByRole("button", { name: "Adicionar", exact: true }).click();
+      13 | }
+        at cadastrar (/home/claude/proj/fruits-app/tests/e2e/04-admin.spec.ts:10:14)
+        at /home/claude/proj/fruits-app/tests/e2e/04-admin.spec.ts:111:5
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    docs/testes/e2e-artefatos/04-admin-Gestão-do-catálog-cf354--enviada-vai-para-o-Storage-chromium-desktop/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: docs/testes/e2e-artefatos/04-admin-Gestão-do-catálog-cf354--enviada-vai-para-o-Storage-chromium-desktop/error-context.md
+
+  8) [chromium-desktop] › tests/e2e/04-admin.spec.ts:116:3 › Gestão do catálogo pelo dono (RF023, RF024) › [RF023] cadastra sem foto e a loja mostra o ícone no lugar 
+
+    Error: page.fill: Error: Cannot type text into input[type=number]
+    Call log:
+      - waiting for locator('input[name="preco"]')
+        - locator resolved to <input min="0" value="" step="0.01" required="" name="preco" type="number" max="99999.99" placeholder="Preço (ex: 7.50)"/>
+        - fill("4,00")
+      - attempting fill action
+        - waiting for element to be visible, enabled and editable
+
+
+       8 | async function cadastrar(page: import("@playwright/test").Page, nome: string, preco: string, comFoto = true) {
+       9 |   await page.fill('input[name="nome"]', nome);
+    > 10 |   await page.fill('input[name="preco"]', preco);
+         |              ^
+      11 |   if (comFoto) await page.setInputFiles('input[name="imagem"]', { name: "foto.png", mimeType: "image/png", buffer: PNG });
+      12 |   await page.getByRole("button", { name: "Adicionar", exact: true }).click();
+      13 | }
+        at cadastrar (/home/claude/proj/fruits-app/tests/e2e/04-admin.spec.ts:10:14)
+        at /home/claude/proj/fruits-app/tests/e2e/04-admin.spec.ts:117:5
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    docs/testes/e2e-artefatos/04-admin-Gestão-do-catálog-eab5a-oja-mostra-o-ícone-no-lugar-chromium-desktop/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: docs/testes/e2e-artefatos/04-admin-Gestão-do-catálog-eab5a-oja-mostra-o-ícone-no-lugar-chromium-desktop/error-context.md
+
+  9) [chromium-desktop] › tests/e2e/04-admin.spec.ts:137:3 › Gestão do catálogo pelo dono (RF023, RF024) › [RF023] editar com nova foto troca a imagem e apaga a antiga do Storage 
+
+    Error: page.fill: Error: Cannot type text into input[type=number]
+    Call log:
+      - waiting for locator('input[name="preco"]')
+        - locator resolved to <input min="0" value="" step="0.01" required="" name="preco" type="number" max="99999.99" placeholder="Preço (ex: 7.50)"/>
+        - fill("12,00")
+      - attempting fill action
+        - waiting for element to be visible, enabled and editable
+
+
+       8 | async function cadastrar(page: import("@playwright/test").Page, nome: string, preco: string, comFoto = true) {
+       9 |   await page.fill('input[name="nome"]', nome);
+    > 10 |   await page.fill('input[name="preco"]', preco);
+         |              ^
+      11 |   if (comFoto) await page.setInputFiles('input[name="imagem"]', { name: "foto.png", mimeType: "image/png", buffer: PNG });
+      12 |   await page.getByRole("button", { name: "Adicionar", exact: true }).click();
+      13 | }
+        at cadastrar (/home/claude/proj/fruits-app/tests/e2e/04-admin.spec.ts:10:14)
+        at /home/claude/proj/fruits-app/tests/e2e/04-admin.spec.ts:138:5
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    docs/testes/e2e-artefatos/04-admin-Gestão-do-catálog-abdd7-e-apaga-a-antiga-do-Storage-chromium-desktop/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: docs/testes/e2e-artefatos/04-admin-Gestão-do-catálog-abdd7-e-apaga-a-antiga-do-Storage-chromium-desktop/error-context.md
+
+  10) [chromium-desktop] › tests/e2e/04-admin.spec.ts:158:3 › Gestão do catálogo pelo dono (RF023, RF024) › remover: pede confirmação, apaga o produto e a foto 
+
+    Error: page.fill: Error: Cannot type text into input[type=number]
+    Call log:
+      - waiting for locator('input[name="preco"]')
+        - locator resolved to <input min="0" value="" step="0.01" required="" name="preco" type="number" max="99999.99" placeholder="Preço (ex: 7.50)"/>
+        - fill("6,00")
+      - attempting fill action
+        - waiting for element to be visible, enabled and editable
+
+
+       8 | async function cadastrar(page: import("@playwright/test").Page, nome: string, preco: string, comFoto = true) {
+       9 |   await page.fill('input[name="nome"]', nome);
+    > 10 |   await page.fill('input[name="preco"]', preco);
+         |              ^
+      11 |   if (comFoto) await page.setInputFiles('input[name="imagem"]', { name: "foto.png", mimeType: "image/png", buffer: PNG });
+      12 |   await page.getByRole("button", { name: "Adicionar", exact: true }).click();
+      13 | }
+        at cadastrar (/home/claude/proj/fruits-app/tests/e2e/04-admin.spec.ts:10:14)
+        at /home/claude/proj/fruits-app/tests/e2e/04-admin.spec.ts:159:5
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    docs/testes/e2e-artefatos/04-admin-Gestão-do-catálog-65f5d-ão-apaga-o-produto-e-a-foto-chromium-desktop/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: docs/testes/e2e-artefatos/04-admin-Gestão-do-catálog-65f5d-ão-apaga-o-produto-e-a-foto-chromium-desktop/error-context.md
+
+  11) [chromium-desktop] › tests/e2e/04-admin.spec.ts:177:3 › Gestão do catálogo pelo dono (RF023, RF024) › [RF023] o servidor rejeita preço vazio mesmo se a validação do navegador for burlada 
+
+    Error: expect(locator).toContainText(expected) failed
+
+    Locator: getByRole('alert')
+    Expected pattern: /preço válido/i
+    Error: strict mode violation: getByRole('alert') resolved to 2 elements:
+        1) <p role="alert">Informe um preço válido maior que zero (ex: 7,50).</p> aka getByText('Informe um preço válido maior')
+        2) <div role="alert" aria-live="assertive" id="__next-route-announcer__">G E S T Ã O</div> aka locator('[id="__next-route-announcer__"]')
+
+    Call log:
+      - Expect "toContainText" getByRole('alert') with timeout 8000ms
+      - waiting for getByRole('alert')
+        - locator resolved to <div role="alert" aria-live="assertive" id="__next-route-announcer__">G E S T Ã O</div>
+        - unexpected value "G E S T Ã O"
+
+
+      180 |     await page.fill('input[name="nome"]', "Sem preço");
+      181 |     await page.getByRole("button", { name: "Adicionar", exact: true }).click();
+    > 182 |     await expect(page.getByRole("alert")).toContainText(/preço válido/i);
+          |                                           ^
+      183 |     expect((await estadoDoBanco(request)).produtos.length).toBe(antes);
+      184 |   });
+      185 |
+        at /home/claude/proj/fruits-app/tests/e2e/04-admin.spec.ts:182:43
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    docs/testes/e2e-artefatos/04-admin-Gestão-do-catálog-26b41-ão-do-navegador-for-burlada-chromium-desktop/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: docs/testes/e2e-artefatos/04-admin-Gestão-do-catálog-26b41-ão-do-navegador-for-burlada-chromium-desktop/error-context.md
+
+  12) [chromium-desktop] › tests/e2e/04-admin.spec.ts:186:3 › Gestão do catálogo pelo dono (RF023, RF024) › [RF023] o servidor rejeita nome em branco mesmo burlando o navegador 
+
+    Error: expect(locator).toContainText(expected) failed
+
+    Locator: getByRole('alert')
+    Expected pattern: /nome/i
+    Error: strict mode violation: getByRole('alert') resolved to 2 elements:
+        1) <p role="alert">O nome deve ter de 1 a 80 caracteres.</p> aka getByText('O nome deve ter de 1 a 80')
+        2) <div role="alert" aria-live="assertive" id="__next-route-announcer__">G E S T Ã O</div> aka locator('[id="__next-route-announcer__"]')
+
+    Call log:
+      - Expect "toContainText" getByRole('alert') with timeout 8000ms
+      - waiting for getByRole('alert')
+        - locator resolved to <div role="alert" aria-live="assertive" id="__next-route-announcer__">G E S T Ã O</div>
+        - unexpected value "G E S T Ã O"
+
+
+      190 |     await page.fill('input[name="preco"]', "5");
+      191 |     await page.getByRole("button", { name: "Adicionar", exact: true }).click();
+    > 192 |     await expect(page.getByRole("alert")).toContainText(/nome/i);
+          |                                           ^
+      193 |     expect((await estadoDoBanco(request)).produtos.length).toBe(antes);
+      194 |   });
+      195 |
+        at /home/claude/proj/fruits-app/tests/e2e/04-admin.spec.ts:192:43
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    docs/testes/e2e-artefatos/04-admin-Gestão-do-catálog-94596--mesmo-burlando-o-navegador-chromium-desktop/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: docs/testes/e2e-artefatos/04-admin-Gestão-do-catálog-94596--mesmo-burlando-o-navegador-chromium-desktop/error-context.md
+
+  13) [chromium-desktop] › tests/e2e/04-admin.spec.ts:196:3 › Gestão do catálogo pelo dono (RF023, RF024) › [RF023] arquivo de texto disfarçado de .jpg é recusado 
+
+    Error: expect(locator).toContainText(expected) failed
+
+    Locator: getByRole('alert')
+    Expected pattern: /JPG, PNG ou WEBP/
+    Error: strict mode violation: getByRole('alert') resolved to 2 elements:
+        1) <p role="alert">Envie uma imagem JPG, PNG ou WEBP.</p> aka getByText('Envie uma imagem JPG, PNG ou')
+        2) <div role="alert" aria-live="assertive" id="__next-route-announcer__">G E S T Ã O</div> aka locator('[id="__next-route-announcer__"]')
+
+    Call log:
+      - Expect "toContainText" getByRole('alert') with timeout 8000ms
+      - waiting for getByRole('alert')
+        - locator resolved to <div role="alert" aria-live="assertive" id="__next-route-announcer__">G E S T Ã O</div>
+        - unexpected value "G E S T Ã O"
+
+
+      200 |     await page.setInputFiles('input[name="imagem"]', { name: "falso.jpg", mimeType: "image/jpeg", buffer: Buffer.from("isto é só texto") });
+      201 |     await page.getByRole("button", { name: "Adicionar", exact: true }).click();
+    > 202 |     await expect(page.getByRole("alert")).toContainText(/JPG, PNG ou WEBP/);
+          |                                           ^
+      203 |     const depois = await estadoDoBanco(request);
+      204 |     expect(depois.produtos.length).toBe(antes.produtos.length);
+      205 |     expect(depois.storage.length).toBe(antes.storage.length);
+        at /home/claude/proj/fruits-app/tests/e2e/04-admin.spec.ts:202:43
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    docs/testes/e2e-artefatos/04-admin-Gestão-do-catálog-3e4f8-isfarçado-de-jpg-é-recusado-chromium-desktop/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: docs/testes/e2e-artefatos/04-admin-Gestão-do-catálog-3e4f8-isfarçado-de-jpg-é-recusado-chromium-desktop/error-context.md
+
+  14) [chromium-desktop] › tests/e2e/04-admin.spec.ts:208:3 › Gestão do catálogo pelo dono (RF023, RF024) › [RF023] após um erro de validação, o que o dono digitou NÃO some do formulário 
+
+    Error: page.fill: Error: Cannot type text into input[type=number]
+    Call log:
+      - waiting for locator('input[name="preco"]')
+        - locator resolved to <input min="0" value="" step="0.01" required="" name="preco" type="number" max="99999.99" placeholder="Preço (ex: 7.50)"/>
+        - fill("12,50")
+      - attempting fill action
+        - waiting for element to be visible, enabled and editable
+
+
+      208 |   test("[RF023] após um erro de validação, o que o dono digitou NÃO some do formulário", async ({ page }) => {
+      209 |     await page.fill('input[name="nome"]', "Uva Rubi");
+    > 210 |     await page.fill('input[name="preco"]', "12,50");
+          |                ^
+      211 |     await page.setInputFiles('input[name="imagem"]', { name: "falso.jpg", mimeType: "image/jpeg", buffer: Buffer.from("texto") });
+      212 |     await page.getByRole("button", { name: "Adicionar", exact: true }).click();
+      213 |     await expect(page.getByRole("alert")).toBeVisible();
+        at /home/claude/proj/fruits-app/tests/e2e/04-admin.spec.ts:210:16
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    docs/testes/e2e-artefatos/04-admin-Gestão-do-catálog-8b658-itou-NÃO-some-do-formulário-chromium-desktop/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: docs/testes/e2e-artefatos/04-admin-Gestão-do-catálog-8b658-itou-NÃO-some-do-formulário-chromium-desktop/error-context.md
+
+  15) [chromium-desktop] › tests/e2e/04-admin.spec.ts:218:3 › Gestão do catálogo pelo dono (RF023, RF024) › segurança: nome com HTML/script é exibido como texto e não executa (XSS) 
+
+    Error: page.fill: Error: Cannot type text into input[type=number]
+    Call log:
+      - waiting for locator('input[name="preco"]')
+        - locator resolved to <input min="0" value="" step="0.01" required="" name="preco" type="number" max="99999.99" placeholder="Preço (ex: 7.50)"/>
+        - fill("1,00")
+      - attempting fill action
+        - waiting for element to be visible, enabled and editable
+
+
+       8 | async function cadastrar(page: import("@playwright/test").Page, nome: string, preco: string, comFoto = true) {
+       9 |   await page.fill('input[name="nome"]', nome);
+    > 10 |   await page.fill('input[name="preco"]', preco);
+         |              ^
+      11 |   if (comFoto) await page.setInputFiles('input[name="imagem"]', { name: "foto.png", mimeType: "image/png", buffer: PNG });
+      12 |   await page.getByRole("button", { name: "Adicionar", exact: true }).click();
+      13 | }
+        at cadastrar (/home/claude/proj/fruits-app/tests/e2e/04-admin.spec.ts:10:14)
+        at /home/claude/proj/fruits-app/tests/e2e/04-admin.spec.ts:220:5
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    docs/testes/e2e-artefatos/04-admin-Gestão-do-catálog-513ea-mo-texto-e-não-executa-XSS--chromium-desktop/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: docs/testes/e2e-artefatos/04-admin-Gestão-do-catálog-513ea-mo-texto-e-não-executa-XSS--chromium-desktop/error-context.md
+
+  16) [chromium-desktop] › tests/e2e/05-nao-funcionais.spec.ts:115:3 › RNF007 - Segurança da comunicação › [RNF007] cookie de sessão do admin é HttpOnly, SameSite e Secure em produção 
+
+    Error: cookie sb-127-auth-token deveria ser HttpOnly
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: true
+    Received: false
+
+      119 |     expect(cookies.length).toBeGreaterThan(0);
+      120 |     for (const c of cookies) {
+    > 121 |       expect(c.httpOnly, `cookie ${c.name} deveria ser HttpOnly`).toBe(true);
+          |                                                                   ^
+      122 |       expect(c.sameSite).not.toBe("None");
+      123 |       expect(c.secure, `cookie ${c.name} deveria ser Secure`).toBe(true);
+      124 |     }
+        at /home/claude/proj/fruits-app/tests/e2e/05-nao-funcionais.spec.ts:121:67
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    docs/testes/e2e-artefatos/05-nao-funcionais-RNF007---30ed2-meSite-e-Secure-em-produção-chromium-desktop/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: docs/testes/e2e-artefatos/05-nao-funcionais-RNF007---30ed2-meSite-e-Secure-em-produção-chromium-desktop/error-context.md
+
+  16 failed
+    [chromium-desktop] › tests/e2e/01-catalogo.spec.ts:7:3 › Catálogo (RF004, RF005, RF006, RN003) › [RF004] o cliente acessa o catálogo pelo menu, sem fazer login 
+    [chromium-desktop] › tests/e2e/04-admin.spec.ts:23:3 › Login e logout do administrador (RF002, RF003) › [RF002] senha errada mostra erro genérico e não cria sessão 
+    [chromium-desktop] › tests/e2e/04-admin.spec.ts:30:3 › Login e logout do administrador (RF002, RF003) › [RF002] e-mail inexistente mostra a MESMA mensagem (não revela quem tem conta) 
+    [chromium-desktop] › tests/e2e/04-admin.spec.ts:35:3 › Login e logout do administrador (RF002, RF003) › [RF002] usuário comum (não admin) com senha certa NÃO entra e a sessão é encerrada 
+    [chromium-desktop] › tests/e2e/04-admin.spec.ts:85:3 › Gestão do catálogo pelo dono (RF023, RF024) › [RF023] cadastra produto com foto e ele aparece na loja com o preço certo 
+    [chromium-desktop] › tests/e2e/04-admin.spec.ts:95:3 › Gestão do catálogo pelo dono (RF023, RF024) › [RF023] produto novo nasce disponível e aparece no catálogo do cliente 
+    [chromium-desktop] › tests/e2e/04-admin.spec.ts:109:3 › Gestão do catálogo pelo dono (RF023, RF024) › [RF023] a foto enviada vai para o Storage 
+    [chromium-desktop] › tests/e2e/04-admin.spec.ts:116:3 › Gestão do catálogo pelo dono (RF023, RF024) › [RF023] cadastra sem foto e a loja mostra o ícone no lugar 
+    [chromium-desktop] › tests/e2e/04-admin.spec.ts:137:3 › Gestão do catálogo pelo dono (RF023, RF024) › [RF023] editar com nova foto troca a imagem e apaga a antiga do Storage 
+    [chromium-desktop] › tests/e2e/04-admin.spec.ts:158:3 › Gestão do catálogo pelo dono (RF023, RF024) › remover: pede confirmação, apaga o produto e a foto 
+    [chromium-desktop] › tests/e2e/04-admin.spec.ts:177:3 › Gestão do catálogo pelo dono (RF023, RF024) › [RF023] o servidor rejeita preço vazio mesmo se a validação do navegador for burlada 
+    [chromium-desktop] › tests/e2e/04-admin.spec.ts:186:3 › Gestão do catálogo pelo dono (RF023, RF024) › [RF023] o servidor rejeita nome em branco mesmo burlando o navegador 
+    [chromium-desktop] › tests/e2e/04-admin.spec.ts:196:3 › Gestão do catálogo pelo dono (RF023, RF024) › [RF023] arquivo de texto disfarçado de .jpg é recusado 
+    [chromium-desktop] › tests/e2e/04-admin.spec.ts:208:3 › Gestão do catálogo pelo dono (RF023, RF024) › [RF023] após um erro de validação, o que o dono digitou NÃO some do formulário 
+    [chromium-desktop] › tests/e2e/04-admin.spec.ts:218:3 › Gestão do catálogo pelo dono (RF023, RF024) › segurança: nome com HTML/script é exibido como texto e não executa (XSS) 
+    [chromium-desktop] › tests/e2e/05-nao-funcionais.spec.ts:115:3 › RNF007 - Segurança da comunicação › [RNF007] cookie de sessão do admin é HttpOnly, SameSite e Secure em produção 
+  66 passed (1.8m)

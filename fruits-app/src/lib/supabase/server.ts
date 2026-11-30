@@ -3,6 +3,7 @@ import { createServerClient } from "@supabase/ssr";
 import { createClient as createJsClient } from "@supabase/supabase-js";
 import { cookies } from "next/headers";
 import { getSupabaseEnv } from "./env";
+import { opcoesSeguras } from "./cookies";
 
 /** Cliente com a sessão do usuário (cookies). Usado no painel admin. */
 export async function createClient() {
@@ -15,7 +16,7 @@ export async function createClient() {
       getAll: () => cookieStore.getAll(),
       setAll(list) {
         try {
-          list.forEach(({ name, value, options }) => cookieStore.set(name, value, options));
+          list.forEach(({ name, value, options }) => cookieStore.set(name, value, opcoesSeguras(options)));
         } catch {
           // chamado de um Server Component: o proxy já renova a sessão.
         }

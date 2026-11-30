@@ -1,0 +1,517 @@
+[WebServer] (node:2984) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:2993) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:3006) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 82 tests using 1 worker
+
+(node:3019) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   1 [chromium-desktop] › tests/e2e/01-catalogo.spec.ts:7:3 › Catálogo (RF004, RF005, RF006, RN003) › [RF004] o cliente acessa o catálogo pelo menu, sem fazer login (1.4s)
+  ✓   2 [chromium-desktop] › tests/e2e/01-catalogo.spec.ts:15:3 › Catálogo (RF004, RF005, RF006, RN003) › [RF005] cada produto mostra nome, preço em reais, foto e botão de adicionar (987ms)
+  ✓   3 [chromium-desktop] › tests/e2e/01-catalogo.spec.ts:27:3 › Catálogo (RF004, RF005, RF006, RN003) › [RF005] preços dos 8 produtos conferem com o Figma (956ms)
+[WebServer] Error: Route "/admin/dashboard": Next.js encountered the unstable value `Date.now()` while prerendering.
+[WebServer] 
+[WebServer] This value can change between renders, so it must be either prerendered or computed later.
+[WebServer] 
+[WebServer] Ways to fix this:
+[WebServer]   - [dynamic] Render at request time by adding a dynamic data access (e.g. `await connection()`) before this call
+[WebServer]   - [cache] Prerender and cache the value with `"use cache"`
+[WebServer]   - [client] Render the value on the client with `"use client"`
+[WebServer]   - [measure] If the value is for telemetry, use a timing API such as `performance.now()`
+[WebServer] 
+[WebServer] Learn more: https://nextjs.org/docs/messages/blocking-prerender-current-time
+[WebServer]     at da.__loadSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:12946)
+[WebServer]     at async da._useSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:12344)
+[WebServer]     at async da._emitInitialSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:20176)
+  ✓   4 [chromium-desktop] › tests/e2e/01-catalogo.spec.ts:38:3 › Catálogo (RF004, RF005, RF006, RN003) › [RF006][RN003] produto indisponível não aparece no catálogo do cliente (2.7s)
+[WebServer] Error: Route "/admin/dashboard": Next.js encountered the unstable value `Date.now()` while prerendering.
+[WebServer] 
+[WebServer] This value can change between renders, so it must be either prerendered or computed later.
+[WebServer] 
+[WebServer] Ways to fix this:
+[WebServer]   - [dynamic] Render at request time by adding a dynamic data access (e.g. `await connection()`) before this call
+[WebServer]   - [cache] Prerender and cache the value with `"use cache"`
+[WebServer]   - [client] Render the value on the client with `"use client"`
+[WebServer]   - [measure] If the value is for telemetry, use a timing API such as `performance.now()`
+[WebServer] 
+[WebServer] Learn more: https://nextjs.org/docs/messages/blocking-prerender-current-time
+[WebServer]     at da.__loadSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:12946)
+[WebServer]     at async da._useSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:12344)
+[WebServer]     at async da._emitInitialSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:20176)
+  ✓   5 [chromium-desktop] › tests/e2e/01-catalogo.spec.ts:55:3 › Catálogo (RF004, RF005, RF006, RN003) › [RF006] ao mostrar de novo, o produto volta ao catálogo (2.5s)
+  ✓   6 [chromium-desktop] › tests/e2e/01-catalogo.spec.ts:66:3 › Catálogo (RF004, RF005, RF006, RN003) › [RF004] navegação: todas as páginas do Figma abrem e destacam o menu (3.5s)
+  ✓   7 [chromium-desktop] › tests/e2e/01-catalogo.spec.ts:81:3 › Catálogo (RF004, RF005, RF006, RN003) › a raiz / leva direto à loja (não existe login de cliente) (345ms)
+  ✓   8 [chromium-desktop] › tests/e2e/02-carrinho.spec.ts:10:3 › Carrinho (RF007, RF008, RF009, RF010) › [RF007] começa em 'Carrinho 0' e o contador sobe ao adicionar (1.3s)
+  ✓   9 [chromium-desktop] › tests/e2e/02-carrinho.spec.ts:18:3 › Carrinho (RF007, RF008, RF009, RF010) › [RF010] a revisão lista os itens e mostra o total (2 bananas + 1 maçã = R$ 20,88) (1.4s)
+  ✓  10 [chromium-desktop] › tests/e2e/02-carrinho.spec.ts:27:3 › Carrinho (RF007, RF008, RF009, RF010) › [RF008] botões + e − alteram a quantidade e o total é recalculado na hora (1.1s)
+  ✓  11 [chromium-desktop] › tests/e2e/02-carrinho.spec.ts:39:3 › Carrinho (RF007, RF008, RF009, RF010) › [RF008][RF009] diminuir até zero remove o item (1.1s)
+  ✓  12 [chromium-desktop] › tests/e2e/02-carrinho.spec.ts:47:3 › Carrinho (RF007, RF008, RF009, RF010) › [RF009] o ✕ remove o item inteiro e mantém os outros (1.6s)
+  ✓  13 [chromium-desktop] › tests/e2e/02-carrinho.spec.ts:58:3 › Carrinho (RF007, RF008, RF009, RF010) › [RF010] o carrinho continua ao navegar entre as páginas (1.6s)
+  ✓  14 [chromium-desktop] › tests/e2e/02-carrinho.spec.ts:67:3 › Carrinho (RF007, RF008, RF009, RF010) › [RF009] 'Limpar Sacola' esvazia o carrinho (1.1s)
+  ✓  15 [chromium-desktop] › tests/e2e/02-carrinho.spec.ts:75:3 › Carrinho (RF007, RF008, RF009, RF010) › fecha a sacola clicando fora dela (1.1s)
+  ✓  16 [chromium-desktop] › tests/e2e/03-pedido.spec.ts:16:3 › Finalização do pedido (RF014, RF016, RF017, RF020, RF021, RNF008) › [RF021] antes de enviar, o cliente revisa itens, total e preenche o formulário (1.6s)
+  ✓  17 [chromium-desktop] › tests/e2e/03-pedido.spec.ts:22:3 › Finalização do pedido (RF014, RF016, RF017, RF020, RF021, RNF008) › [RF021] não deixa enviar sem o nome do cliente (1.5s)
+  ✓  18 [chromium-desktop] › tests/e2e/03-pedido.spec.ts:29:3 › Finalização do pedido (RF014, RF016, RF017, RF020, RF021, RNF008) › [RNF008] o pedido enviado contém cliente, itens, quantidades e total corretos (1.4s)
+  ✓  19 [chromium-desktop] › tests/e2e/03-pedido.spec.ts:40:3 › Finalização do pedido (RF014, RF016, RF017, RF020, RF021, RNF008) › [RNF008] acentos e emojis do pedido chegam íntegros (sem corromper) (1.4s)
+  ✓  20 [chromium-desktop] › tests/e2e/03-pedido.spec.ts:48:3 › Finalização do pedido (RF014, RF016, RF017, RF020, RF021, RNF008) › [RF014] sem endereço, o pedido é de retirada na loja (1.5s)
+  ✓  21 [chromium-desktop] › tests/e2e/03-pedido.spec.ts:54:3 › Finalização do pedido (RF014, RF016, RF017, RF020, RF021, RNF008) › [RF014] com endereço, o pedido é de entrega naquele endereço (1.4s)
+  ✓  22 [chromium-desktop] › tests/e2e/03-pedido.spec.ts:63:3 › Finalização do pedido (RF014, RF016, RF017, RF020, RF021, RNF008) › [RF016] o cliente escolhe entre PIX, Cartão e Dinheiro (PIX é o padrão) (1.4s)
+  ✓  23 [chromium-desktop] › tests/e2e/03-pedido.spec.ts:73:3 › Finalização do pedido (RF014, RF016, RF017, RF020, RF021, RNF008) › [RF020] pagamento com cartão no recebimento é registrado no pedido (1.4s)
+  ✓  24 [chromium-desktop] › tests/e2e/03-pedido.spec.ts:80:3 › Finalização do pedido (RF014, RF016, RF017, RF020, RF021, RNF008) › [RF017] o campo de troco só aparece para pagamento em dinheiro (1.5s)
+  ✓  25 [chromium-desktop] › tests/e2e/03-pedido.spec.ts:88:3 › Finalização do pedido (RF014, RF016, RF017, RF020, RF021, RNF008) › [RF017] o valor do troco vai no pedido (1.4s)
+[WebServer] Error: Route "/admin/dashboard": Next.js encountered the unstable value `Date.now()` while prerendering.
+[WebServer] 
+[WebServer] This value can change between renders, so it must be either prerendered or computed later.
+[WebServer] 
+[WebServer] Ways to fix this:
+[WebServer]   - [dynamic] Render at request time by adding a dynamic data access (e.g. `await connection()`) before this call
+[WebServer]   - [cache] Prerender and cache the value with `"use cache"`
+[WebServer]   - [client] Render the value on the client with `"use client"`
+[WebServer]   - [measure] If the value is for telemetry, use a timing API such as `performance.now()`
+[WebServer] 
+[WebServer] Learn more: https://nextjs.org/docs/messages/blocking-prerender-current-time
+[WebServer]     at da.__loadSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:12946)
+[WebServer]     at async da._useSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:12344)
+[WebServer]     at async da._emitInitialSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:20176)
+  ✓  26 [chromium-desktop] › tests/e2e/04-admin.spec.ts:16:3 › Login e logout do administrador (RF002, RF003) › [RF002] admin com e-mail e senha corretos entra no painel (1.2s)
+[WebServer] [login] Supabase Auth: 400 invalid_credentials Invalid login credentials
+  ✓  27 [chromium-desktop] › tests/e2e/04-admin.spec.ts:23:3 › Login e logout do administrador (RF002, RF003) › [RF002] senha errada mostra erro genérico e não cria sessão (817ms)
+[WebServer] [login] Supabase Auth: 400 invalid_credentials Invalid login credentials
+  ✓  28 [chromium-desktop] › tests/e2e/04-admin.spec.ts:30:3 › Login e logout do administrador (RF002, RF003) › [RF002] e-mail inexistente mostra a MESMA mensagem (não revela quem tem conta) (786ms)
+[WebServer] [login] Usuário autenticado, mas NÃO está na tabela public.admins.
+  ✓  29 [chromium-desktop] › tests/e2e/04-admin.spec.ts:35:3 › Login e logout do administrador (RF002, RF003) › [RF002] usuário comum (não admin) com senha certa NÃO entra e a sessão é encerrada (869ms)
+  ✓  30 [chromium-desktop] › tests/e2e/04-admin.spec.ts:44:3 › Login e logout do administrador (RF002, RF003) › [RF002] abrir /admin/dashboard direto, sem login, volta para a tela de login (230ms)
+  ✓  31 [chromium-desktop] › tests/e2e/04-admin.spec.ts:50:3 › Login e logout do administrador (RF002, RF003) › [RF002] campos de e-mail e senha são obrigatórios e a senha fica oculta (770ms)
+[WebServer] Error: Route "/admin/dashboard": Next.js encountered the unstable value `Date.now()` while prerendering.
+[WebServer] 
+[WebServer] This value can change between renders, so it must be either prerendered or computed later.
+[WebServer] 
+[WebServer] Ways to fix this:
+[WebServer]   - [dynamic] Render at request time by adding a dynamic data access (e.g. `await connection()`) before this call
+[WebServer]   - [cache] Prerender and cache the value with `"use cache"`
+[WebServer]   - [client] Render the value on the client with `"use client"`
+[WebServer]   - [measure] If the value is for telemetry, use a timing API such as `performance.now()`
+[WebServer] 
+[WebServer] Learn more: https://nextjs.org/docs/messages/blocking-prerender-current-time
+[WebServer]     at da.__loadSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:12946)
+[WebServer]     at async da._useSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:12344)
+[WebServer]     at async da._emitInitialSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:20176)
+  ✓  32 [chromium-desktop] › tests/e2e/04-admin.spec.ts:59:3 › Login e logout do administrador (RF002, RF003) › [RF003] 'Sair' encerra a sessão e o painel deixa de abrir (1.3s)
+[WebServer] Error: Route "/admin/dashboard": Next.js encountered the unstable value `Date.now()` while prerendering.
+[WebServer] 
+[WebServer] This value can change between renders, so it must be either prerendered or computed later.
+[WebServer] 
+[WebServer] Ways to fix this:
+[WebServer]   - [dynamic] Render at request time by adding a dynamic data access (e.g. `await connection()`) before this call
+[WebServer]   - [cache] Prerender and cache the value with `"use cache"`
+[WebServer]   - [client] Render the value on the client with `"use client"`
+[WebServer]   - [measure] If the value is for telemetry, use a timing API such as `performance.now()`
+[WebServer] 
+[WebServer] Learn more: https://nextjs.org/docs/messages/blocking-prerender-current-time
+[WebServer]     at da.__loadSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:12946)
+[WebServer]     at async da._useSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:12344)
+[WebServer]     at async da._emitInitialSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:20176)
+  ✓  33 [chromium-desktop] › tests/e2e/04-admin.spec.ts:69:3 › Login e logout do administrador (RF002, RF003) › [RF003] depois de sair, o botão Voltar não reabre o painel (sem cache) (1.8s)
+[WebServer] Error: Route "/admin/dashboard": Next.js encountered the unstable value `Date.now()` while prerendering.
+[WebServer] 
+[WebServer] This value can change between renders, so it must be either prerendered or computed later.
+[WebServer] 
+[WebServer] Ways to fix this:
+[WebServer]   - [dynamic] Render at request time by adding a dynamic data access (e.g. `await connection()`) before this call
+[WebServer]   - [cache] Prerender and cache the value with `"use cache"`
+[WebServer]   - [client] Render the value on the client with `"use client"`
+[WebServer]   - [measure] If the value is for telemetry, use a timing API such as `performance.now()`
+[WebServer] 
+[WebServer] Learn more: https://nextjs.org/docs/messages/blocking-prerender-current-time
+[WebServer]     at da.__loadSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:12946)
+[WebServer]     at async da._useSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:12344)
+[WebServer]     at async da._emitInitialSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:20176)
+  ✓  34 [chromium-desktop] › tests/e2e/04-admin.spec.ts:85:3 › Gestão do catálogo pelo dono (RF023, RF024) › [RF023] cadastra produto com foto e ele aparece na loja com o preço certo (1.3s)
+[WebServer] Error: Route "/admin/dashboard": Next.js encountered the unstable value `Date.now()` while prerendering.
+[WebServer] 
+[WebServer] This value can change between renders, so it must be either prerendered or computed later.
+[WebServer] 
+[WebServer] Ways to fix this:
+[WebServer]   - [dynamic] Render at request time by adding a dynamic data access (e.g. `await connection()`) before this call
+[WebServer]   - [cache] Prerender and cache the value with `"use cache"`
+[WebServer]   - [client] Render the value on the client with `"use client"`
+[WebServer]   - [measure] If the value is for telemetry, use a timing API such as `performance.now()`
+[WebServer] 
+[WebServer] Learn more: https://nextjs.org/docs/messages/blocking-prerender-current-time
+[WebServer]     at da.__loadSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:12946)
+[WebServer]     at async da._useSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:12344)
+[WebServer]     at async da._emitInitialSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:20176)
+  ✓  35 [chromium-desktop] › tests/e2e/04-admin.spec.ts:95:3 › Gestão do catálogo pelo dono (RF023, RF024) › [RF023] produto novo nasce disponível e aparece no catálogo do cliente (2.2s)
+[WebServer] Error: Route "/admin/dashboard": Next.js encountered the unstable value `Date.now()` while prerendering.
+[WebServer] 
+[WebServer] This value can change between renders, so it must be either prerendered or computed later.
+[WebServer] 
+[WebServer] Ways to fix this:
+[WebServer]   - [dynamic] Render at request time by adding a dynamic data access (e.g. `await connection()`) before this call
+[WebServer]   - [cache] Prerender and cache the value with `"use cache"`
+[WebServer]   - [client] Render the value on the client with `"use client"`
+[WebServer]   - [measure] If the value is for telemetry, use a timing API such as `performance.now()`
+[WebServer] 
+[WebServer] Learn more: https://nextjs.org/docs/messages/blocking-prerender-current-time
+[WebServer]     at da.__loadSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:12946)
+[WebServer]     at async da._useSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:12344)
+[WebServer]     at async da._emitInitialSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:20176)
+  ✓  36 [chromium-desktop] › tests/e2e/04-admin.spec.ts:109:3 › Gestão do catálogo pelo dono (RF023, RF024) › [RF023] a foto enviada vai para o Storage (1.3s)
+[WebServer] Error: Route "/admin/dashboard": Next.js encountered the unstable value `Date.now()` while prerendering.
+[WebServer] 
+[WebServer] This value can change between renders, so it must be either prerendered or computed later.
+[WebServer] 
+[WebServer] Ways to fix this:
+[WebServer]   - [dynamic] Render at request time by adding a dynamic data access (e.g. `await connection()`) before this call
+[WebServer]   - [cache] Prerender and cache the value with `"use cache"`
+[WebServer]   - [client] Render the value on the client with `"use client"`
+[WebServer]   - [measure] If the value is for telemetry, use a timing API such as `performance.now()`
+[WebServer] 
+[WebServer] Learn more: https://nextjs.org/docs/messages/blocking-prerender-current-time
+[WebServer]     at da.__loadSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:12946)
+[WebServer]     at async da._useSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:12344)
+[WebServer]     at async da._emitInitialSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:20176)
+  ✓  37 [chromium-desktop] › tests/e2e/04-admin.spec.ts:116:3 › Gestão do catálogo pelo dono (RF023, RF024) › [RF023] cadastra sem foto e a loja mostra o ícone no lugar (2.4s)
+[WebServer] Error: Route "/admin/dashboard": Next.js encountered the unstable value `Date.now()` while prerendering.
+[WebServer] 
+[WebServer] This value can change between renders, so it must be either prerendered or computed later.
+[WebServer] 
+[WebServer] Ways to fix this:
+[WebServer]   - [dynamic] Render at request time by adding a dynamic data access (e.g. `await connection()`) before this call
+[WebServer]   - [cache] Prerender and cache the value with `"use cache"`
+[WebServer]   - [client] Render the value on the client with `"use client"`
+[WebServer]   - [measure] If the value is for telemetry, use a timing API such as `performance.now()`
+[WebServer] 
+[WebServer] Learn more: https://nextjs.org/docs/messages/blocking-prerender-current-time
+[WebServer]     at da.__loadSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:12946)
+[WebServer]     at async da._useSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:12344)
+[WebServer]     at async da._emitInitialSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:20176)
+  ✓  38 [chromium-desktop] › tests/e2e/04-admin.spec.ts:126:3 › Gestão do catálogo pelo dono (RF023, RF024) › [RF023] editar: muda nome e preço (1.7s)
+[WebServer] Error: Route "/admin/dashboard": Next.js encountered the unstable value `Date.now()` while prerendering.
+[WebServer] 
+[WebServer] This value can change between renders, so it must be either prerendered or computed later.
+[WebServer] 
+[WebServer] Ways to fix this:
+[WebServer]   - [dynamic] Render at request time by adding a dynamic data access (e.g. `await connection()`) before this call
+[WebServer]   - [cache] Prerender and cache the value with `"use cache"`
+[WebServer]   - [client] Render the value on the client with `"use client"`
+[WebServer]   - [measure] If the value is for telemetry, use a timing API such as `performance.now()`
+[WebServer] 
+[WebServer] Learn more: https://nextjs.org/docs/messages/blocking-prerender-current-time
+[WebServer]     at da.__loadSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:12946)
+[WebServer]     at async da._useSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:12344)
+[WebServer]     at async da._emitInitialSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:20176)
+  ✓  39 [chromium-desktop] › tests/e2e/04-admin.spec.ts:137:3 › Gestão do catálogo pelo dono (RF023, RF024) › [RF023] editar com nova foto troca a imagem e apaga a antiga do Storage (1.6s)
+[WebServer] Error: Route "/admin/dashboard": Next.js encountered the unstable value `Date.now()` while prerendering.
+[WebServer] 
+[WebServer] This value can change between renders, so it must be either prerendered or computed later.
+[WebServer] 
+[WebServer] Ways to fix this:
+[WebServer]   - [dynamic] Render at request time by adding a dynamic data access (e.g. `await connection()`) before this call
+[WebServer]   - [cache] Prerender and cache the value with `"use cache"`
+[WebServer]   - [client] Render the value on the client with `"use client"`
+[WebServer]   - [measure] If the value is for telemetry, use a timing API such as `performance.now()`
+[WebServer] 
+[WebServer] Learn more: https://nextjs.org/docs/messages/blocking-prerender-current-time
+[WebServer]     at da.__loadSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:12946)
+[WebServer]     at async da._useSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:12344)
+[WebServer]     at async da._emitInitialSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:20176)
+  ✓  40 [chromium-desktop] › tests/e2e/04-admin.spec.ts:148:3 › Gestão do catálogo pelo dono (RF023, RF024) › [RF024] 'Ocultar' indisponibiliza o produto e 'Mostrar' reativa (1.4s)
+[WebServer] Error: Route "/admin/dashboard": Next.js encountered the unstable value `Date.now()` while prerendering.
+[WebServer] 
+[WebServer] This value can change between renders, so it must be either prerendered or computed later.
+[WebServer] 
+[WebServer] Ways to fix this:
+[WebServer]   - [dynamic] Render at request time by adding a dynamic data access (e.g. `await connection()`) before this call
+[WebServer]   - [cache] Prerender and cache the value with `"use cache"`
+[WebServer]   - [client] Render the value on the client with `"use client"`
+[WebServer]   - [measure] If the value is for telemetry, use a timing API such as `performance.now()`
+[WebServer] 
+[WebServer] Learn more: https://nextjs.org/docs/messages/blocking-prerender-current-time
+[WebServer]     at da.__loadSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:12946)
+[WebServer]     at async da._useSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:12344)
+[WebServer]     at async da._emitInitialSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:20176)
+  ✓  41 [chromium-desktop] › tests/e2e/04-admin.spec.ts:158:3 › Gestão do catálogo pelo dono (RF023, RF024) › remover: pede confirmação, apaga o produto e a foto (1.6s)
+[WebServer] Error: Route "/admin/dashboard": Next.js encountered the unstable value `Date.now()` while prerendering.
+[WebServer] 
+[WebServer] This value can change between renders, so it must be either prerendered or computed later.
+[WebServer] 
+[WebServer] Ways to fix this:
+[WebServer]   - [dynamic] Render at request time by adding a dynamic data access (e.g. `await connection()`) before this call
+[WebServer]   - [cache] Prerender and cache the value with `"use cache"`
+[WebServer]   - [client] Render the value on the client with `"use client"`
+[WebServer]   - [measure] If the value is for telemetry, use a timing API such as `performance.now()`
+[WebServer] 
+[WebServer] Learn more: https://nextjs.org/docs/messages/blocking-prerender-current-time
+[WebServer]     at da.__loadSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:12946)
+[WebServer]     at async da._useSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:12344)
+[WebServer]     at async da._emitInitialSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:20176)
+  ✓  42 [chromium-desktop] › tests/e2e/04-admin.spec.ts:177:3 › Gestão do catálogo pelo dono (RF023, RF024) › [RF023] o servidor rejeita preço vazio mesmo se a validação do navegador for burlada (1.4s)
+[WebServer] Error: Route "/admin/dashboard": Next.js encountered the unstable value `Date.now()` while prerendering.
+[WebServer] 
+[WebServer] This value can change between renders, so it must be either prerendered or computed later.
+[WebServer] 
+[WebServer] Ways to fix this:
+[WebServer]   - [dynamic] Render at request time by adding a dynamic data access (e.g. `await connection()`) before this call
+[WebServer]   - [cache] Prerender and cache the value with `"use cache"`
+[WebServer]   - [client] Render the value on the client with `"use client"`
+[WebServer]   - [measure] If the value is for telemetry, use a timing API such as `performance.now()`
+[WebServer] 
+[WebServer] Learn more: https://nextjs.org/docs/messages/blocking-prerender-current-time
+[WebServer]     at da.__loadSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:12946)
+[WebServer]     at async da._useSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:12344)
+[WebServer]     at async da._emitInitialSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:20176)
+  ✓  43 [chromium-desktop] › tests/e2e/04-admin.spec.ts:186:3 › Gestão do catálogo pelo dono (RF023, RF024) › [RF023] o servidor rejeita nome em branco mesmo burlando o navegador (1.5s)
+[WebServer] Error: Route "/admin/dashboard": Next.js encountered the unstable value `Date.now()` while prerendering.
+[WebServer] 
+[WebServer] This value can change between renders, so it must be either prerendered or computed later.
+[WebServer] 
+[WebServer] Ways to fix this:
+[WebServer]   - [dynamic] Render at request time by adding a dynamic data access (e.g. `await connection()`) before this call
+[WebServer]   - [cache] Prerender and cache the value with `"use cache"`
+[WebServer]   - [client] Render the value on the client with `"use client"`
+[WebServer]   - [measure] If the value is for telemetry, use a timing API such as `performance.now()`
+[WebServer] 
+[WebServer] Learn more: https://nextjs.org/docs/messages/blocking-prerender-current-time
+[WebServer]     at da.__loadSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:12946)
+[WebServer]     at async da._useSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:12344)
+[WebServer]     at async da._emitInitialSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:20176)
+  ✓  44 [chromium-desktop] › tests/e2e/04-admin.spec.ts:196:3 › Gestão do catálogo pelo dono (RF023, RF024) › [RF023] arquivo de texto disfarçado de .jpg é recusado (1.4s)
+[WebServer] Error: Route "/admin/dashboard": Next.js encountered the unstable value `Date.now()` while prerendering.
+[WebServer] 
+[WebServer] This value can change between renders, so it must be either prerendered or computed later.
+[WebServer] 
+[WebServer] Ways to fix this:
+[WebServer]   - [dynamic] Render at request time by adding a dynamic data access (e.g. `await connection()`) before this call
+[WebServer]   - [cache] Prerender and cache the value with `"use cache"`
+[WebServer]   - [client] Render the value on the client with `"use client"`
+[WebServer]   - [measure] If the value is for telemetry, use a timing API such as `performance.now()`
+[WebServer] 
+[WebServer] Learn more: https://nextjs.org/docs/messages/blocking-prerender-current-time
+[WebServer]     at da.__loadSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:12946)
+[WebServer]     at async da._useSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:12344)
+[WebServer]     at async da._emitInitialSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:20176)
+  ✘  45 [chromium-desktop] › tests/e2e/04-admin.spec.ts:208:3 › Gestão do catálogo pelo dono (RF023, RF024) › [RF023] após um erro de validação, o que o dono digitou NÃO some do formulário (9.4s)
+(node:3791) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] Error: Route "/admin/dashboard": Next.js encountered the unstable value `Date.now()` while prerendering.
+[WebServer] 
+[WebServer] This value can change between renders, so it must be either prerendered or computed later.
+[WebServer] 
+[WebServer] Ways to fix this:
+[WebServer]   - [dynamic] Render at request time by adding a dynamic data access (e.g. `await connection()`) before this call
+[WebServer]   - [cache] Prerender and cache the value with `"use cache"`
+[WebServer]   - [client] Render the value on the client with `"use client"`
+[WebServer]   - [measure] If the value is for telemetry, use a timing API such as `performance.now()`
+[WebServer] 
+[WebServer] Learn more: https://nextjs.org/docs/messages/blocking-prerender-current-time
+[WebServer]     at da.__loadSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:12946)
+[WebServer]     at async da._useSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:12344)
+[WebServer]     at async da._emitInitialSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:20176)
+  ✓  46 [chromium-desktop] › tests/e2e/04-admin.spec.ts:218:3 › Gestão do catálogo pelo dono (RF023, RF024) › segurança: nome com HTML/script é exibido como texto e não executa (XSS) (2.3s)
+  ✓  47 [chromium-desktop] › tests/e2e/04-admin.spec.ts:233:3 › Banco protegido contra acesso direto (RLS) › visitante anônimo não consegue inserir, alterar nem apagar produtos pela API (29ms)
+      /loja: goto=125ms | DOMContentLoaded=64ms | load=120ms
+  ✓  48 [chromium-desktop] › tests/e2e/05-nao-funcionais.spec.ts:14:5 › RNF002 - Tempo de carregamento (até 3 s) › [RNF002] /loja carrega em até 3 segundos (280ms)
+      /loja/produtos: goto=163ms | DOMContentLoaded=113ms | load=160ms
+  ✓  49 [chromium-desktop] › tests/e2e/05-nao-funcionais.spec.ts:14:5 › RNF002 - Tempo de carregamento (até 3 s) › [RNF002] /loja/produtos carrega em até 3 segundos (319ms)
+      /loja/sobre: goto=128ms | DOMContentLoaded=61ms | load=124ms
+  ✓  50 [chromium-desktop] › tests/e2e/05-nao-funcionais.spec.ts:14:5 › RNF002 - Tempo de carregamento (até 3 s) › [RNF002] /loja/sobre carrega em até 3 segundos (246ms)
+      /loja/servicos: goto=161ms | DOMContentLoaded=80ms | load=157ms
+  ✓  51 [chromium-desktop] › tests/e2e/05-nao-funcionais.spec.ts:14:5 › RNF002 - Tempo de carregamento (até 3 s) › [RNF002] /loja/servicos carrega em até 3 segundos (325ms)
+      /loja/contato: goto=151ms | DOMContentLoaded=67ms | load=147ms
+  ✓  52 [chromium-desktop] › tests/e2e/05-nao-funcionais.spec.ts:14:5 › RNF002 - Tempo de carregamento (até 3 s) › [RNF002] /loja/contato carrega em até 3 segundos (313ms)
+      /admin: goto=128ms | DOMContentLoaded=39ms | load=125ms
+  ✓  53 [chromium-desktop] › tests/e2e/05-nao-funcionais.spec.ts:14:5 › RNF002 - Tempo de carregamento (até 3 s) › [RNF002] /admin carrega em até 3 segundos (233ms)
+  ✓  54 [chromium-desktop] › tests/e2e/05-nao-funcionais.spec.ts:38:7 › RNF006 - Responsividade › [RNF006] /loja sem rolagem horizontal em celular (360px) (873ms)
+  ✓  55 [chromium-desktop] › tests/e2e/05-nao-funcionais.spec.ts:38:7 › RNF006 - Responsividade › [RNF006] /loja/produtos sem rolagem horizontal em celular (360px) (937ms)
+  ✓  56 [chromium-desktop] › tests/e2e/05-nao-funcionais.spec.ts:38:7 › RNF006 - Responsividade › [RNF006] /loja/sobre sem rolagem horizontal em celular (360px) (883ms)
+  ✓  57 [chromium-desktop] › tests/e2e/05-nao-funcionais.spec.ts:38:7 › RNF006 - Responsividade › [RNF006] /loja/servicos sem rolagem horizontal em celular (360px) (874ms)
+  ✓  58 [chromium-desktop] › tests/e2e/05-nao-funcionais.spec.ts:38:7 › RNF006 - Responsividade › [RNF006] /loja/contato sem rolagem horizontal em celular (360px) (870ms)
+  ✓  59 [chromium-desktop] › tests/e2e/05-nao-funcionais.spec.ts:52:5 › RNF006 - Responsividade › [RNF006] sacola (modal) cabe na tela em celular (1.3s)
+[WebServer] Error: Route "/admin/dashboard": Next.js encountered the unstable value `Date.now()` while prerendering.
+[WebServer] 
+[WebServer] This value can change between renders, so it must be either prerendered or computed later.
+[WebServer] 
+[WebServer] Ways to fix this:
+[WebServer]   - [dynamic] Render at request time by adding a dynamic data access (e.g. `await connection()`) before this call
+[WebServer]   - [cache] Prerender and cache the value with `"use cache"`
+[WebServer]   - [client] Render the value on the client with `"use client"`
+[WebServer]   - [measure] If the value is for telemetry, use a timing API such as `performance.now()`
+[WebServer] 
+[WebServer] Learn more: https://nextjs.org/docs/messages/blocking-prerender-current-time
+[WebServer]     at da.__loadSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:12946)
+[WebServer]     at async da._useSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:12344)
+[WebServer]     at async da._emitInitialSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:20176)
+  ✓  60 [chromium-desktop] › tests/e2e/05-nao-funcionais.spec.ts:63:5 › RNF006 - Responsividade › [RNF006] painel admin sem rolagem horizontal em celular (880ms)
+  ✓  61 [chromium-desktop] › tests/e2e/05-nao-funcionais.spec.ts:38:7 › RNF006 - Responsividade › [RNF006] /loja sem rolagem horizontal em tablet (768px) (863ms)
+  ✓  62 [chromium-desktop] › tests/e2e/05-nao-funcionais.spec.ts:38:7 › RNF006 - Responsividade › [RNF006] /loja/produtos sem rolagem horizontal em tablet (768px) (988ms)
+  ✓  63 [chromium-desktop] › tests/e2e/05-nao-funcionais.spec.ts:38:7 › RNF006 - Responsividade › [RNF006] /loja/sobre sem rolagem horizontal em tablet (768px) (850ms)
+  ✓  64 [chromium-desktop] › tests/e2e/05-nao-funcionais.spec.ts:38:7 › RNF006 - Responsividade › [RNF006] /loja/servicos sem rolagem horizontal em tablet (768px) (882ms)
+  ✓  65 [chromium-desktop] › tests/e2e/05-nao-funcionais.spec.ts:38:7 › RNF006 - Responsividade › [RNF006] /loja/contato sem rolagem horizontal em tablet (768px) (865ms)
+  ✓  66 [chromium-desktop] › tests/e2e/05-nao-funcionais.spec.ts:52:5 › RNF006 - Responsividade › [RNF006] sacola (modal) cabe na tela em tablet (1.4s)
+[WebServer] Error: Route "/admin/dashboard": Next.js encountered the unstable value `Date.now()` while prerendering.
+[WebServer] 
+[WebServer] This value can change between renders, so it must be either prerendered or computed later.
+[WebServer] 
+[WebServer] Ways to fix this:
+[WebServer]   - [dynamic] Render at request time by adding a dynamic data access (e.g. `await connection()`) before this call
+[WebServer]   - [cache] Prerender and cache the value with `"use cache"`
+[WebServer]   - [client] Render the value on the client with `"use client"`
+[WebServer]   - [measure] If the value is for telemetry, use a timing API such as `performance.now()`
+[WebServer] 
+[WebServer] Learn more: https://nextjs.org/docs/messages/blocking-prerender-current-time
+[WebServer]     at da.__loadSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:12946)
+[WebServer]     at async da._useSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:12344)
+[WebServer]     at async da._emitInitialSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:20176)
+  ✓  67 [chromium-desktop] › tests/e2e/05-nao-funcionais.spec.ts:63:5 › RNF006 - Responsividade › [RNF006] painel admin sem rolagem horizontal em tablet (916ms)
+  ✓  68 [chromium-desktop] › tests/e2e/05-nao-funcionais.spec.ts:38:7 › RNF006 - Responsividade › [RNF006] /loja sem rolagem horizontal em desktop (1280px) (850ms)
+  ✓  69 [chromium-desktop] › tests/e2e/05-nao-funcionais.spec.ts:38:7 › RNF006 - Responsividade › [RNF006] /loja/produtos sem rolagem horizontal em desktop (1280px) (916ms)
+  ✓  70 [chromium-desktop] › tests/e2e/05-nao-funcionais.spec.ts:38:7 › RNF006 - Responsividade › [RNF006] /loja/sobre sem rolagem horizontal em desktop (1280px) (829ms)
+  ✓  71 [chromium-desktop] › tests/e2e/05-nao-funcionais.spec.ts:38:7 › RNF006 - Responsividade › [RNF006] /loja/servicos sem rolagem horizontal em desktop (1280px) (853ms)
+  ✓  72 [chromium-desktop] › tests/e2e/05-nao-funcionais.spec.ts:38:7 › RNF006 - Responsividade › [RNF006] /loja/contato sem rolagem horizontal em desktop (1280px) (906ms)
+  ✓  73 [chromium-desktop] › tests/e2e/05-nao-funcionais.spec.ts:52:5 › RNF006 - Responsividade › [RNF006] sacola (modal) cabe na tela em desktop (1.5s)
+[WebServer] Error: Route "/admin/dashboard": Next.js encountered the unstable value `Date.now()` while prerendering.
+[WebServer] 
+[WebServer] This value can change between renders, so it must be either prerendered or computed later.
+[WebServer] 
+[WebServer] Ways to fix this:
+[WebServer]   - [dynamic] Render at request time by adding a dynamic data access (e.g. `await connection()`) before this call
+[WebServer]   - [cache] Prerender and cache the value with `"use cache"`
+[WebServer]   - [client] Render the value on the client with `"use client"`
+[WebServer]   - [measure] If the value is for telemetry, use a timing API such as `performance.now()`
+[WebServer] 
+[WebServer] Learn more: https://nextjs.org/docs/messages/blocking-prerender-current-time
+[WebServer]     at da.__loadSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:12946)
+[WebServer]     at async da._useSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:12344)
+[WebServer]     at async da._emitInitialSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:20176)
+  ✓  74 [chromium-desktop] › tests/e2e/05-nao-funcionais.spec.ts:63:5 › RNF006 - Responsividade › [RNF006] painel admin sem rolagem horizontal em desktop (962ms)
+  ✓  75 [chromium-desktop] › tests/e2e/05-nao-funcionais.spec.ts:73:3 › RNF006 - Responsividade › [RNF006] no celular o catálogo vira 1 coluna; no desktop, 4 colunas (1.2s)
+  ✓  76 [chromium-desktop] › tests/e2e/05-nao-funcionais.spec.ts:86:3 › RNF007 - Segurança da comunicação › [RNF007] força HTTPS futuro (HSTS) e demais cabeçalhos de segurança (66ms)
+  ✓  77 [chromium-desktop] › tests/e2e/05-nao-funcionais.spec.ts:98:3 › RNF007 - Segurança da comunicação › [RNF007] páginas do admin nunca ficam em cache (13ms)
+[WebServer] Error: Route "/admin/dashboard": Next.js encountered the unstable value `Date.now()` while prerendering.
+[WebServer] 
+[WebServer] This value can change between renders, so it must be either prerendered or computed later.
+[WebServer] 
+[WebServer] Ways to fix this:
+[WebServer]   - [dynamic] Render at request time by adding a dynamic data access (e.g. `await connection()`) before this call
+[WebServer]   - [cache] Prerender and cache the value with `"use cache"`
+[WebServer]   - [client] Render the value on the client with `"use client"`
+[WebServer]   - [measure] If the value is for telemetry, use a timing API such as `performance.now()`
+[WebServer] 
+[WebServer] Learn more: https://nextjs.org/docs/messages/blocking-prerender-current-time
+[WebServer]     at da.__loadSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:12946)
+[WebServer]     at async da._useSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:12344)
+[WebServer]     at async da._emitInitialSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:20176)
+  ✓  78 [chromium-desktop] › tests/e2e/05-nao-funcionais.spec.ts:102:3 › RNF007 - Segurança da comunicação › [RNF007] o navegador nunca fala direto com o banco (só o servidor Next fala) (1.8s)
+[WebServer] Error: Route "/admin/dashboard": Next.js encountered the unstable value `Date.now()` while prerendering.
+[WebServer] 
+[WebServer] This value can change between renders, so it must be either prerendered or computed later.
+[WebServer] 
+[WebServer] Ways to fix this:
+[WebServer]   - [dynamic] Render at request time by adding a dynamic data access (e.g. `await connection()`) before this call
+[WebServer]   - [cache] Prerender and cache the value with `"use cache"`
+[WebServer]   - [client] Render the value on the client with `"use client"`
+[WebServer]   - [measure] If the value is for telemetry, use a timing API such as `performance.now()`
+[WebServer] 
+[WebServer] Learn more: https://nextjs.org/docs/messages/blocking-prerender-current-time
+[WebServer]     at da.__loadSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:12946)
+[WebServer]     at async da._useSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:12344)
+[WebServer]     at async da._emitInitialSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:20176)
+  ✘  79 [chromium-desktop] › tests/e2e/05-nao-funcionais.spec.ts:115:3 › RNF007 - Segurança da comunicação › [RNF007] cookie de sessão do admin é HttpOnly, SameSite e Secure em produção (957ms)
+(node:4314) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] Error: Route "/admin/dashboard": Next.js encountered the unstable value `Date.now()` while prerendering.
+[WebServer] 
+[WebServer] This value can change between renders, so it must be either prerendered or computed later.
+[WebServer] 
+[WebServer] Ways to fix this:
+[WebServer]   - [dynamic] Render at request time by adding a dynamic data access (e.g. `await connection()`) before this call
+[WebServer]   - [cache] Prerender and cache the value with `"use cache"`
+[WebServer]   - [client] Render the value on the client with `"use client"`
+[WebServer]   - [measure] If the value is for telemetry, use a timing API such as `performance.now()`
+[WebServer] 
+[WebServer] Learn more: https://nextjs.org/docs/messages/blocking-prerender-current-time
+[WebServer]     at da.__loadSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:12946)
+[WebServer]     at async da._useSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:12344)
+[WebServer]     at async da._emitInitialSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:20176)
+  ✓  80 [chromium-desktop] › tests/e2e/05-nao-funcionais.spec.ts:131:3 › RNF003 - Proteção de senhas › [RNF003] a senha digitada nunca aparece em cookies, HTML, localStorage ou sessionStorage (1.1s)
+[WebServer] Error: Route "/admin/dashboard": Next.js encountered the unstable value `Date.now()` while prerendering.
+[WebServer] 
+[WebServer] This value can change between renders, so it must be either prerendered or computed later.
+[WebServer] 
+[WebServer] Ways to fix this:
+[WebServer]   - [dynamic] Render at request time by adding a dynamic data access (e.g. `await connection()`) before this call
+[WebServer]   - [cache] Prerender and cache the value with `"use cache"`
+[WebServer]   - [client] Render the value on the client with `"use client"`
+[WebServer]   - [measure] If the value is for telemetry, use a timing API such as `performance.now()`
+[WebServer] 
+[WebServer] Learn more: https://nextjs.org/docs/messages/blocking-prerender-current-time
+[WebServer]     at da.__loadSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:12946)
+[WebServer]     at async da._useSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:12344)
+[WebServer]     at async da._emitInitialSession (.next/server/chunks/ssr/_1j2nehwkf8rax._.js:46:20176)
+  ✓  81 [chromium-desktop] › tests/e2e/05-nao-funcionais.spec.ts:142:3 › RNF003 - Proteção de senhas › [RNF003] o campo de senha é do tipo password e a senha não vai na URL (977ms)
+  ✓  82 [chromium-desktop] › tests/e2e/05-nao-funcionais.spec.ts:153:3 › RNF003 - Proteção de senhas › [RNF003] o código do projeto não guarda senhas (nem tabela de senhas no schema) (17ms)
+
+
+  1) [chromium-desktop] › tests/e2e/04-admin.spec.ts:208:3 › Gestão do catálogo pelo dono (RF023, RF024) › [RF023] após um erro de validação, o que o dono digitou NÃO some do formulário 
+
+    Error: expect(locator).toHaveValue(expected) failed
+
+    Locator:  locator('input[name="nome"]')
+    Expected: "Uva Rubi"
+    Received: ""
+    Timeout:  8000ms
+
+    Call log:
+      - Expect "toHaveValue" locator('input[name="nome"]') with timeout 8000ms
+      - waiting for locator('input[name="nome"]')
+        20 × locator resolved to <input value="" required="" name="nome" maxlength="80" placeholder="Nome (ex: Morango)"/>
+           - unexpected value ""
+
+
+      212 |     await page.getByRole("button", { name: "Adicionar", exact: true }).click();
+      213 |     await expect(page.locator('p[role="alert"]')).toBeVisible();
+    > 214 |     await expect(page.locator('input[name="nome"]')).toHaveValue("Uva Rubi");
+          |                                                      ^
+      215 |     await expect(page.locator('input[name="preco"]')).toHaveValue(/12[.,]5/);
+      216 |   });
+      217 |
+        at /home/claude/proj/fruits-app/tests/e2e/04-admin.spec.ts:214:54
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    docs/testes/e2e-artefatos/04-admin-Gestão-do-catálog-8b658-itou-NÃO-some-do-formulário-chromium-desktop/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: docs/testes/e2e-artefatos/04-admin-Gestão-do-catálog-8b658-itou-NÃO-some-do-formulário-chromium-desktop/error-context.md
+
+  2) [chromium-desktop] › tests/e2e/05-nao-funcionais.spec.ts:115:3 › RNF007 - Segurança da comunicação › [RNF007] cookie de sessão do admin é HttpOnly, SameSite e Secure em produção 
+
+    Error: cookie sb-127-auth-token deveria ser HttpOnly
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: true
+    Received: false
+
+      119 |     expect(cookies.length).toBeGreaterThan(0);
+      120 |     for (const c of cookies) {
+    > 121 |       expect(c.httpOnly, `cookie ${c.name} deveria ser HttpOnly`).toBe(true);
+          |                                                                   ^
+      122 |       expect(c.sameSite).not.toBe("None");
+      123 |       expect(c.secure, `cookie ${c.name} deveria ser Secure`).toBe(true);
+      124 |     }
+        at /home/claude/proj/fruits-app/tests/e2e/05-nao-funcionais.spec.ts:121:67
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    docs/testes/e2e-artefatos/05-nao-funcionais-RNF007---30ed2-meSite-e-Secure-em-produção-chromium-desktop/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: docs/testes/e2e-artefatos/05-nao-funcionais-RNF007---30ed2-meSite-e-Secure-em-produção-chromium-desktop/error-context.md
+
+  2 failed
+    [chromium-desktop] › tests/e2e/04-admin.spec.ts:208:3 › Gestão do catálogo pelo dono (RF023, RF024) › [RF023] após um erro de validação, o que o dono digitou NÃO some do formulário 
+    [chromium-desktop] › tests/e2e/05-nao-funcionais.spec.ts:115:3 › RNF007 - Segurança da comunicação › [RNF007] cookie de sessão do admin é HttpOnly, SameSite e Secure em produção 
+  80 passed (1.8m)

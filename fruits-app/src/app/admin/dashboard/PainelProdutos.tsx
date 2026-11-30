@@ -1,6 +1,6 @@
 "use client";
 
-import { useActionState, useEffect, useRef, useState, useTransition } from "react";
+import { startTransition, useActionState, useEffect, useRef, useState, useTransition } from "react";
 import { alternarAtivo, excluirProduto, logout, salvarProduto, type Estado } from "../actions";
 
 export interface ProdutoAdmin {
@@ -66,7 +66,16 @@ export default function PainelProdutos({
         <h3>{editando ? `Editando: ${editando.nome}` : "Adicionar Novo Produto"}</h3>
 
         {/* key: troca de produto recria o formulário com os valores novos */}
-        <form ref={formRef} action={acao} key={editando?.id ?? "novo"} style={{ marginTop: 15, display: "grid", gap: 12 }}>
+        <form
+          ref={formRef}
+          key={editando?.id ?? "novo"}
+          // onSubmit (e não action=): o React NÃO limpa o formulário depois de enviar,
+          // então se der erro de validação o dono não perde o que digitou nem a foto escolhida.
+          onSubmit={(e) => {
+            e.preventDefault();
+            const dados = new FormData(e.currentTarget);
+            startTransition(() => acao(dados));
+          }} style={{ marginTop: 15, display: "grid", gap: 12 }}>
           {editando && <input type="hidden" name="id" value={editando.id} />}
 
           <div style={{ display: "flex", gap: 10, flexWrap: "wrap" }}>

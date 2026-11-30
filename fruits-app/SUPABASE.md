@@ -10,7 +10,7 @@
    ```
 5. **Desligar cadastro público:** Authentication > Sign In / Providers > desative **"Allow new users to sign up"**.
 6. **Chaves:** Project Settings > API. Copie `.env.local.example` para `.env.local` e preencha
-   `SUPABASE_URL` e `SUPABASE_ANON_KEY` (chave anon/publishable). **Nunca** use a `service_role`.
+   `SUPABASE_URL` e `SUPABASE_PUBLISHABLE_KEY` (chave publishable ou anon). **Nunca** use a `service_role`.
 7. `npm install` e `npm run dev`. Painel em `/admin`.
 
 ## Recomendado antes de publicar

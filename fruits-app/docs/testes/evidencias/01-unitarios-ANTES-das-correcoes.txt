@@ -1,0 +1,232 @@
+(!) Your Vite config uses features that are unsupported by `configLoader: 'native'`, which is planned to become the default in a future major version of Vite:
+  - ESM syntax in a file loaded as CommonJS (vitest.config.ts:1:1). Use a `.mjs` extension or set `"type": "module"` in the closest package.json
+Set `VITE_CONFIG_NATIVE_IGNORE_WARNING=true` to suppress this warning.
+
+ RUN  v5.1.2 /home/claude/proj/fruits-app
+
+ ✓ tests/unit/actions.test.ts > login (RF002) > campos vazios: mensagem genérica, sem consultar o Supabase 25ms
+ ✓ tests/unit/actions.test.ts > login (RF002) > rejeita e-mail ou senha absurdamente longos 1ms
+ ✓ tests/unit/actions.test.ts > login (RF002) > senha errada: mensagem genérica 1ms
+ ✓ tests/unit/actions.test.ts > login (RF002) > usuário autenticado que NÃO é admin: sessão derrubada e mesma mensagem 1ms
+ ✓ tests/unit/actions.test.ts > login (RF002) > a mensagem é idêntica para 'senha errada' e 'não é admin' (não revela contas) 1ms
+ ✓ tests/unit/actions.test.ts > login (RF002) > admin com senha correta é enviado ao dashboard 1ms
+ ✓ tests/unit/actions.test.ts > login (RF002) > função is_admin com erro: nega o acesso 0ms
+ ✓ tests/unit/actions.test.ts > login (RF002) > Supabase sem configuração: avisa sem derrubar a página 0ms
+ ✓ tests/unit/actions.test.ts > logout (RF003) > encerra a sessão e volta para /admin 1ms
+ ✓ tests/unit/actions.test.ts > salvarProduto (RF023 cadastrar produto) > sem sessão de admin: recusa e não toca no banco 0ms
+ ✓ tests/unit/actions.test.ts > salvarProduto (RF023 cadastrar produto) > cadastra produto válido (preço com vírgula) 1ms
+ ✓ tests/unit/actions.test.ts > salvarProduto (RF023 cadastrar produto) > checkbox desmarcado grava ativo=false 1ms
+ × tests/unit/actions.test.ts > salvarProduto (RF023 cadastrar produto) > preço vazio é rejeitado (não grava R$ 0,00) 6ms
+   → expected undefined to be defined
+ ✓ tests/unit/actions.test.ts > salvarProduto (RF023 cadastrar produto) > nome inválido é rejeitado 0ms
+ ✓ tests/unit/actions.test.ts > salvarProduto (RF023 cadastrar produto) > envia imagem PNG válida ao Storage e grava a URL 1ms
+ ✓ tests/unit/actions.test.ts > salvarProduto (RF023 cadastrar produto) > texto disfarçado de .jpg é recusado e nada é enviado 0ms
+ ✓ tests/unit/actions.test.ts > salvarProduto (RF023 cadastrar produto) > imagem acima de 2 MB é recusada 1ms
+ ✓ tests/unit/actions.test.ts > salvarProduto (RF023 cadastrar produto) > edição: atualiza pelo id e apaga a foto antiga do Storage 1ms
+ ✓ tests/unit/actions.test.ts > salvarProduto (RF023 cadastrar produto) > falha ao gravar no banco: imagem recém-enviada é removida (sem lixo) 0ms
+ ✓ tests/unit/actions.test.ts > salvarProduto (RF023 cadastrar produto) > id inválido é recusado 0ms
+ ✓ tests/unit/actions.test.ts > alternarAtivo (RF024 indisponibilizar produto) > sem admin: recusa 0ms
+ ✓ tests/unit/actions.test.ts > alternarAtivo (RF024 indisponibilizar produto) > oculta o produto (ativo=false) 3ms
+ ✓ tests/unit/actions.test.ts > alternarAtivo (RF024 indisponibilizar produto) > id inválido é recusado 0ms
+ ✓ tests/unit/actions.test.ts > excluirProduto (remover produto) > sem admin: recusa e nada é apagado 0ms
+ ✓ tests/unit/actions.test.ts > excluirProduto (remover produto) > apaga o registro e a foto do Storage 0ms
+ ✓ tests/unit/actions.test.ts > excluirProduto (remover produto) > foto externa (Unsplash) não é apagada do Storage 0ms
+ ✓ tests/unit/validacao.test.ts > validarNome (RF023 - cadastrar produto) > remove espaços nas pontas 1ms
+ ✓ tests/unit/validacao.test.ts > validarNome (RF023 - cadastrar produto) > aceita acentos e hífen 0ms
+ ✓ tests/unit/validacao.test.ts > validarNome (RF023 - cadastrar produto) > rejeita nome vazio 0ms
+ ✓ tests/unit/validacao.test.ts > validarNome (RF023 - cadastrar produto) > rejeita nome só com espaços 0ms
+ ✓ tests/unit/validacao.test.ts > validarNome (RF023 - cadastrar produto) > rejeita valor ausente (null/undefined) 0ms
+ ✓ tests/unit/validacao.test.ts > validarNome (RF023 - cadastrar produto) > aceita exatamente 80 caracteres e rejeita 81 1ms
+ ✓ tests/unit/validacao.test.ts > validarPreco (RF023 - cadastrar produto) > aceita 7.50 0ms
+ ✓ tests/unit/validacao.test.ts > validarPreco (RF023 - cadastrar produto) > aceita 7,50 0ms
+ ✓ tests/unit/validacao.test.ts > validarPreco (RF023 - cadastrar produto) > aceita 12 0ms
+ ✓ tests/unit/validacao.test.ts > validarPreco (RF023 - cadastrar produto) > aceita 0.99 0ms
+ ✓ tests/unit/validacao.test.ts > validarPreco (RF023 - cadastrar produto) > aceita 99999.99 0ms
+ ✓ tests/unit/validacao.test.ts > validarPreco (RF023 - cadastrar produto) > rejeita abc 0ms
+ ✓ tests/unit/validacao.test.ts > validarPreco (RF023 - cadastrar produto) > rejeita -1 0ms
+ ✓ tests/unit/validacao.test.ts > validarPreco (RF023 - cadastrar produto) > rejeita 100000 0ms
+ ✓ tests/unit/validacao.test.ts > validarPreco (RF023 - cadastrar produto) > rejeita Infinity 0ms
+ ✓ tests/unit/validacao.test.ts > validarPreco (RF023 - cadastrar produto) > rejeita NaN 0ms
+ ✓ tests/unit/validacao.test.ts > validarPreco (RF023 - cadastrar produto) > rejeita 7,5,0 0ms
+ × tests/unit/validacao.test.ts > validarPreco (RF023 - cadastrar produto) > rejeita preço vazio (não pode virar R$ 0,00) 2ms
+   → expected undefined to be defined
+ × tests/unit/validacao.test.ts > validarPreco (RF023 - cadastrar produto) > rejeita preço só com espaços 0ms
+   → expected undefined to be defined
+ × tests/unit/validacao.test.ts > validarPreco (RF023 - cadastrar produto) > rejeita preço ausente (null/undefined) 0ms
+   → expected undefined to be defined
+ × tests/unit/validacao.test.ts > validarPreco (RF023 - cadastrar produto) > rejeita notação científica (1e3) e hexadecimal (0x10) 0ms
+   → expected undefined to be defined
+ × tests/unit/validacao.test.ts > validarPreco (RF023 - cadastrar produto) > rejeita preço zero 0ms
+   → expected undefined to be defined
+ × tests/unit/validacao.test.ts > validarPreco (RF023 - cadastrar produto) > rejeita mais de 2 casas decimais (evita erro de arredondamento) 0ms
+   → expected undefined to be defined
+ ✓ tests/unit/validacao.test.ts > detectarTipo (segurança do upload de imagem) > reconhece JPEG 0ms
+ ✓ tests/unit/validacao.test.ts > detectarTipo (segurança do upload de imagem) > reconhece PNG 0ms
+ ✓ tests/unit/validacao.test.ts > detectarTipo (segurança do upload de imagem) > reconhece WEBP 0ms
+ ✓ tests/unit/validacao.test.ts > detectarTipo (segurança do upload de imagem) > rejeita texto disfarçado de imagem 0ms
+ ✓ tests/unit/validacao.test.ts > detectarTipo (segurança do upload de imagem) > rejeita arquivo executável (MZ) 0ms
+ ✓ tests/unit/validacao.test.ts > detectarTipo (segurança do upload de imagem) > rejeita arquivo vazio ou curto demais 0ms
+ ✓ tests/unit/validacao.test.ts > detectarTipo (segurança do upload de imagem) > RIFF que não é WEBP (ex.: WAV) é rejeitado 0ms
+ ✓ tests/unit/validacao.test.ts > caminhoNoBucket (remoção da foto antiga) > extrai o caminho de uma URL do nosso Storage 0ms
+ ✓ tests/unit/validacao.test.ts > caminhoNoBucket (remoção da foto antiga) > decodifica nomes com espaço 0ms
+ ✓ tests/unit/validacao.test.ts > caminhoNoBucket (remoção da foto antiga) > retorna null para URL externa (ex.: Unsplash) 0ms
+ ✓ tests/unit/validacao.test.ts > caminhoNoBucket (remoção da foto antiga) > retorna null para null/vazio 0ms
+ ✓ tests/unit/validacao.test.ts > caminhoNoBucket (remoção da foto antiga) > bloqueia path traversal (..) 0ms
+ × tests/unit/validacao.test.ts > caminhoNoBucket (remoção da foto antiga) > não quebra com URL malformada (%) 2ms
+   → expected [Function] to not throw an error but 'URIError: URI malformed' was thrown
+ ✓ tests/unit/carrinho.test.tsx > Carrinho (RF007, RF008, RF009, RF010) > RF007: começa vazio e adicionar item aumenta o contador 73ms
+ ✓ tests/unit/carrinho.test.tsx > Carrinho (RF007, RF008, RF009, RF010) > RF007: o mesmo produto duas vezes soma a quantidade (não duplica a linha) 141ms
+ ✓ tests/unit/carrinho.test.tsx > Carrinho (RF007, RF008, RF009, RF010) > RF010: revisão mostra itens e total formatado em reais (3 bananas = 17,97) 45ms
+ ✓ tests/unit/carrinho.test.tsx > Carrinho (RF007, RF008, RF009, RF010) > RF010: total soma produtos diferentes (5,99 + 8,90 = 14,89) 56ms
+ ✓ tests/unit/carrinho.test.tsx > Carrinho (RF007, RF008, RF009, RF010) > carrinho vazio mostra mensagem e total zerado 14ms
+ ✓ tests/unit/carrinho.test.tsx > Carrinho (RF007, RF008, RF009, RF010) > RF008: botão + aumenta e − diminui a quantidade, recalculando o total 56ms
+ ✓ tests/unit/carrinho.test.tsx > Carrinho (RF007, RF008, RF009, RF010) > RF008/RF009: diminuir de 1 para 0 remove o item 32ms
+ ✓ tests/unit/carrinho.test.tsx > Carrinho (RF007, RF008, RF009, RF010) > RF009: o botão ✕ remove o item inteiro, mesmo com várias unidades 57ms
+ ✓ tests/unit/carrinho.test.tsx > Carrinho (RF007, RF008, RF009, RF010) > Limpar Sacola esvazia tudo 35ms
+ ✓ tests/unit/carrinho.test.tsx > Carrinho (RF007, RF008, RF009, RF010) > fechar o modal pelo X 19ms
+ ✓ tests/unit/carrinho.test.tsx > Finalização do pedido pelo WhatsApp (RF014, RF016, RF017, RF020, RF021, RNF008) > RF021: o formulário de finalização só aparece com itens no carrinho 9ms
+ ✓ tests/unit/carrinho.test.tsx > Finalização do pedido pelo WhatsApp (RF014, RF016, RF017, RF020, RF021, RNF008) > exige o nome do cliente antes de enviar 52ms
+ ✓ tests/unit/carrinho.test.tsx > Finalização do pedido pelo WhatsApp (RF014, RF016, RF017, RF020, RF021, RNF008) > RNF008: a mensagem contém cliente, todos os itens, quantidades e o total correto 112ms
+ ✓ tests/unit/carrinho.test.tsx > Finalização do pedido pelo WhatsApp (RF014, RF016, RF017, RF020, RF021, RNF008) > RF014: sem endereço = retirada na loja 85ms
+ ✓ tests/unit/carrinho.test.tsx > Finalização do pedido pelo WhatsApp (RF014, RF016, RF017, RF020, RF021, RNF008) > RF014: com endereço = entrega nesse endereço 146ms
+ ✓ tests/unit/carrinho.test.tsx > Finalização do pedido pelo WhatsApp (RF014, RF016, RF017, RF020, RF021, RNF008) > RF016: PIX é a forma de pagamento padrão 68ms
+ ✓ tests/unit/carrinho.test.tsx > Finalização do pedido pelo WhatsApp (RF014, RF016, RF017, RF020, RF021, RNF008) > RF016: as 3 formas de pagamento estão disponíveis (PIX, cartão, dinheiro) 32ms
+ ✓ tests/unit/carrinho.test.tsx > Finalização do pedido pelo WhatsApp (RF014, RF016, RF017, RF020, RF021, RNF008) > RF020: pagamento com cartão na entrega é registrado 74ms
+ ✓ tests/unit/carrinho.test.tsx > Finalização do pedido pelo WhatsApp (RF014, RF016, RF017, RF020, RF021, RNF008) > RF017: campo de troco só aparece para dinheiro 49ms
+ ✓ tests/unit/carrinho.test.tsx > Finalização do pedido pelo WhatsApp (RF014, RF016, RF017, RF020, RF021, RNF008) > RF017: o valor do troco vai na mensagem 109ms
+ ✓ tests/unit/carrinho.test.tsx > Finalização do pedido pelo WhatsApp (RF014, RF016, RF017, RF020, RF021, RNF008) > RF017: troco digitado não vaza se trocar para cartão 130ms
+ ✓ tests/unit/header.test.tsx > SiteHeader (RNF004 usabilidade / navegação) > tem os 5 links do menu do Figma 72ms
+ ✓ tests/unit/header.test.tsx > SiteHeader (RNF004 usabilidade / navegação) > marca a página atual como ativa 9ms
+ ✓ tests/unit/header.test.tsx > SiteHeader (RNF004 usabilidade / navegação) > botão do carrinho mostra 'Carrinho 0' e abre a sacola 64ms
+ ✓ tests/unit/proxy.test.ts > proxy: proteção das rotas /admin (RF002) > visitante sem login em /admin/dashboard é redirecionado para /admin 5ms
+ ✓ tests/unit/proxy.test.ts > proxy: proteção das rotas /admin (RF002) > usuário logado passa para /admin/dashboard 1ms
+ ✓ tests/unit/proxy.test.ts > proxy: proteção das rotas /admin (RF002) > a tela de login /admin é acessível sem estar logado 0ms
+ ✓ tests/unit/proxy.test.ts > proxy: proteção das rotas /admin (RF002) > sem configuração do Supabase, o dashboard continua bloqueado 1ms
+ ✓ tests/unit/proxy.test.ts > proxy: proteção das rotas /admin (RF002) > sem configuração, a tela de login não é bloqueada 1ms
+ ✓ tests/unit/produtos.test.ts > listarProdutosAtivos (RF004, RF005, RF006) > consulta só produtos ativos, ordenados por id 2ms
+ ✓ tests/unit/produtos.test.ts > listarProdutosAtivos (RF004, RF005, RF006) > converte os campos para o formato da loja (nome, preço numérico, imagem) 1ms
+ ✓ tests/unit/produtos.test.ts > listarProdutosAtivos (RF004, RF005, RF006) > produto sem foto vira imagem vazia (a loja mostra um ícone) 0ms
+ ✓ tests/unit/produtos.test.ts > listarProdutosAtivos (RF004, RF005, RF006) > catálogo vazio retorna lista vazia (e não null) 0ms
+ ✓ tests/unit/produtos.test.ts > listarProdutosAtivos (RF004, RF005, RF006) > erro do banco retorna null e registra no terminal 1ms
+ ✓ tests/unit/produtos.test.ts > listarProdutosAtivos (RF004, RF005, RF006) > falha de rede (exceção) retorna null 0ms
+ ✓ tests/unit/env.test.ts > getSupabaseEnv (configuração do Supabase) > retorna null quando nada está configurado 2ms
+ ✓ tests/unit/env.test.ts > getSupabaseEnv (configuração do Supabase) > retorna null se só a URL existir 0ms
+ ✓ tests/unit/env.test.ts > getSupabaseEnv (configuração do Supabase) > lê SUPABASE_URL + SUPABASE_ANON_KEY 1ms
+ ✓ tests/unit/env.test.ts > getSupabaseEnv (configuração do Supabase) > lê os nomes NEXT_PUBLIC_ (caso real do usuário) 0ms
+ ✓ tests/unit/env.test.ts > getSupabaseEnv (configuração do Supabase) > prefere a chave publishable à anon quando as duas existem 0ms
+ ✓ tests/unit/env.test.ts > getSupabaseEnv (configuração do Supabase) > remove espaços e aspas coladas no .env 0ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 8 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  tests/unit/actions.test.ts > salvarProduto (RF023 cadastrar produto) > preço vazio é rejeitado (não grava R$ 0,00)
+AssertionError: expected undefined to be defined
+ ❯ tests/unit/actions.test.ts:155:20
+    153|     const m = fakeAdmin();
+    154|     const r = await salvarProduto({}, form({ nome: "Kiwi", preco: "" }…
+    155|     expect(r.erro).toBeDefined();
+       |                    ^
+    156|     expect(m.insert).not.toHaveBeenCalled();
+    157|   });
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/8]⎯
+
+ FAIL  tests/unit/validacao.test.ts > validarPreco (RF023 - cadastrar produto) > rejeita preço vazio (não pode virar R$ 0,00)
+AssertionError: expected undefined to be defined
+ ❯ tests/unit/validacao.test.ts:44:35
+     42|
+     43|   it("rejeita preço vazio (não pode virar R$ 0,00)", () => {
+     44|     expect(validarPreco("").erro).toBeDefined();
+       |                                   ^
+     45|   });
+     46|   it("rejeita preço só com espaços", () => {
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/8]⎯
+
+ FAIL  tests/unit/validacao.test.ts > validarPreco (RF023 - cadastrar produto) > rejeita preço só com espaços
+AssertionError: expected undefined to be defined
+ ❯ tests/unit/validacao.test.ts:47:38
+     45|   });
+     46|   it("rejeita preço só com espaços", () => {
+     47|     expect(validarPreco("   ").erro).toBeDefined();
+       |                                      ^
+     48|   });
+     49|   it("rejeita preço ausente (null/undefined)", () => {
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/8]⎯
+
+ FAIL  tests/unit/validacao.test.ts > validarPreco (RF023 - cadastrar produto) > rejeita preço ausente (null/undefined)
+AssertionError: expected undefined to be defined
+ ❯ tests/unit/validacao.test.ts:50:37
+     48|   });
+     49|   it("rejeita preço ausente (null/undefined)", () => {
+     50|     expect(validarPreco(null).erro).toBeDefined();
+       |                                     ^
+     51|     expect(validarPreco(undefined).erro).toBeDefined();
+     52|   });
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[4/8]⎯
+
+ FAIL  tests/unit/validacao.test.ts > validarPreco (RF023 - cadastrar produto) > rejeita notação científica (1e3) e hexadecimal (0x10)
+AssertionError: expected undefined to be defined
+ ❯ tests/unit/validacao.test.ts:54:38
+     52|   });
+     53|   it("rejeita notação científica (1e3) e hexadecimal (0x10)", () => {
+     54|     expect(validarPreco("1e3").erro).toBeDefined();
+       |                                      ^
+     55|     expect(validarPreco("0x10").erro).toBeDefined();
+     56|   });
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[5/8]⎯
+
+ FAIL  tests/unit/validacao.test.ts > validarPreco (RF023 - cadastrar produto) > rejeita preço zero
+AssertionError: expected undefined to be defined
+ ❯ tests/unit/validacao.test.ts:58:36
+     56|   });
+     57|   it("rejeita preço zero", () => {
+     58|     expect(validarPreco("0").erro).toBeDefined();
+       |                                    ^
+     59|   });
+     60|   it("rejeita mais de 2 casas decimais (evita erro de arredondamento)"…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[6/8]⎯
+
+ FAIL  tests/unit/validacao.test.ts > validarPreco (RF023 - cadastrar produto) > rejeita mais de 2 casas decimais (evita erro de arredondamento)
+AssertionError: expected undefined to be defined
+ ❯ tests/unit/validacao.test.ts:61:40
+     59|   });
+     60|   it("rejeita mais de 2 casas decimais (evita erro de arredondamento)"…
+     61|     expect(validarPreco("1.005").erro).toBeDefined();
+       |                                        ^
+     62|   });
+     63| });
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[7/8]⎯
+
+ FAIL  tests/unit/validacao.test.ts > caminhoNoBucket (remoção da foto antiga) > não quebra com URL malformada (%)
+AssertionError: expected [Function] to not throw an error but 'URIError: URI malformed' was thrown
+
+- Expected:
+undefined
+
++ Received:
+"URIError: URI malformed"
+
+ ❯ tests/unit/validacao.test.ts:111:62
+    109|   });
+    110|   it("não quebra com URL malformada (%)", () => {
+    111|     expect(() => caminhoNoBucket(base + "%E0%A4%A.jpg")).not.toThrow();
+       |                                                              ^
+    112|     expect(caminhoNoBucket(base + "%E0%A4%A.jpg")).toBeNull();
+    113|   });
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[8/8]⎯
+
+
+ Test Files  2 failed | 5 passed (7)
+      Tests  8 failed | 95 passed (103)
+   Start at  00:55:46
+   Duration  3.77s (tests 53%, environment 29%, import 16%, transform 2%, worker 1%)
+
+    Isolate  7 workers spawned · ~210ms startup each (spawn + environment, per file)
+             at least ~1.26s faster with isolate: false — reuses workers across files instead of one per file
+

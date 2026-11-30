@@ -1,0 +1,200 @@
+<testsuites id="" name="" tests="82" failures="0" skipped="0" errors="0" time="95.61473600000001">
+<testsuite name="01-catalogo.spec.ts" timestamp="2026-11-30T01:07:32.534Z" hostname="chromium-desktop" tests="7" failures="0" skipped="0" time="12.18" errors="0">
+<testcase name="Catálogo (RF004, RF005, RF006, RN003) › [RF004] o cliente acessa o catálogo pelo menu, sem fazer login" classname="01-catalogo.spec.ts" time="1.438">
+</testcase>
+<testcase name="Catálogo (RF004, RF005, RF006, RN003) › [RF005] cada produto mostra nome, preço em reais, foto e botão de adicionar" classname="01-catalogo.spec.ts" time="1.098">
+</testcase>
+<testcase name="Catálogo (RF004, RF005, RF006, RN003) › [RF005] preços dos 8 produtos conferem com o Figma" classname="01-catalogo.spec.ts" time="1.035">
+</testcase>
+<testcase name="Catálogo (RF004, RF005, RF006, RN003) › [RF006][RN003] produto indisponível não aparece no catálogo do cliente" classname="01-catalogo.spec.ts" time="2.378">
+</testcase>
+<testcase name="Catálogo (RF004, RF005, RF006, RN003) › [RF006] ao mostrar de novo, o produto volta ao catálogo" classname="01-catalogo.spec.ts" time="2.495">
+</testcase>
+<testcase name="Catálogo (RF004, RF005, RF006, RN003) › [RF004] navegação: todas as páginas do Figma abrem e destacam o menu" classname="01-catalogo.spec.ts" time="3.442">
+</testcase>
+<testcase name="Catálogo (RF004, RF005, RF006, RN003) › a raiz / leva direto à loja (não existe login de cliente)" classname="01-catalogo.spec.ts" time="0.294">
+</testcase>
+</testsuite>
+<testsuite name="02-carrinho.spec.ts" timestamp="2026-11-30T01:07:32.534Z" hostname="chromium-desktop" tests="8" failures="0" skipped="0" time="9.874" errors="0">
+<testcase name="Carrinho (RF007, RF008, RF009, RF010) › [RF007] começa em &apos;Carrinho 0&apos; e o contador sobe ao adicionar" classname="02-carrinho.spec.ts" time="1.299">
+</testcase>
+<testcase name="Carrinho (RF007, RF008, RF009, RF010) › [RF010] a revisão lista os itens e mostra o total (2 bananas + 1 maçã = R$ 20,88)" classname="02-carrinho.spec.ts" time="1.402">
+</testcase>
+<testcase name="Carrinho (RF007, RF008, RF009, RF010) › [RF008] botões + e − alteram a quantidade e o total é recalculado na hora" classname="02-carrinho.spec.ts" time="1.091">
+</testcase>
+<testcase name="Carrinho (RF007, RF008, RF009, RF010) › [RF008][RF009] diminuir até zero remove o item" classname="02-carrinho.spec.ts" time="1.008">
+</testcase>
+<testcase name="Carrinho (RF007, RF008, RF009, RF010) › [RF009] o ✕ remove o item inteiro e mantém os outros" classname="02-carrinho.spec.ts" time="1.54">
+</testcase>
+<testcase name="Carrinho (RF007, RF008, RF009, RF010) › [RF010] o carrinho continua ao navegar entre as páginas" classname="02-carrinho.spec.ts" time="1.441">
+</testcase>
+<testcase name="Carrinho (RF007, RF008, RF009, RF010) › [RF009] &apos;Limpar Sacola&apos; esvazia o carrinho" classname="02-carrinho.spec.ts" time="1.062">
+</testcase>
+<testcase name="Carrinho (RF007, RF008, RF009, RF010) › fecha a sacola clicando fora dela" classname="02-carrinho.spec.ts" time="1.031">
+</testcase>
+</testsuite>
+<testsuite name="03-pedido.spec.ts" timestamp="2026-11-30T01:07:32.534Z" hostname="chromium-desktop" tests="10" failures="0" skipped="0" time="14.59" errors="0">
+<testcase name="Finalização do pedido (RF014, RF016, RF017, RF020, RF021, RNF008) › [RF021] antes de enviar, o cliente revisa itens, total e preenche o formulário" classname="03-pedido.spec.ts" time="1.503">
+</testcase>
+<testcase name="Finalização do pedido (RF014, RF016, RF017, RF020, RF021, RNF008) › [RF021] não deixa enviar sem o nome do cliente" classname="03-pedido.spec.ts" time="1.596">
+</testcase>
+<testcase name="Finalização do pedido (RF014, RF016, RF017, RF020, RF021, RNF008) › [RNF008] o pedido enviado contém cliente, itens, quantidades e total corretos" classname="03-pedido.spec.ts" time="1.565">
+</testcase>
+<testcase name="Finalização do pedido (RF014, RF016, RF017, RF020, RF021, RNF008) › [RNF008] acentos e emojis do pedido chegam íntegros (sem corromper)" classname="03-pedido.spec.ts" time="1.432">
+</testcase>
+<testcase name="Finalização do pedido (RF014, RF016, RF017, RF020, RF021, RNF008) › [RF014] sem endereço, o pedido é de retirada na loja" classname="03-pedido.spec.ts" time="1.507">
+</testcase>
+<testcase name="Finalização do pedido (RF014, RF016, RF017, RF020, RF021, RNF008) › [RF014] com endereço, o pedido é de entrega naquele endereço" classname="03-pedido.spec.ts" time="1.374">
+</testcase>
+<testcase name="Finalização do pedido (RF014, RF016, RF017, RF020, RF021, RNF008) › [RF016] o cliente escolhe entre PIX, Cartão e Dinheiro (PIX é o padrão)" classname="03-pedido.spec.ts" time="1.421">
+</testcase>
+<testcase name="Finalização do pedido (RF014, RF016, RF017, RF020, RF021, RNF008) › [RF020] pagamento com cartão no recebimento é registrado no pedido" classname="03-pedido.spec.ts" time="1.415">
+</testcase>
+<testcase name="Finalização do pedido (RF014, RF016, RF017, RF020, RF021, RNF008) › [RF017] o campo de troco só aparece para pagamento em dinheiro" classname="03-pedido.spec.ts" time="1.378">
+</testcase>
+<testcase name="Finalização do pedido (RF014, RF016, RF017, RF020, RF021, RNF008) › [RF017] o valor do troco vai no pedido" classname="03-pedido.spec.ts" time="1.399">
+</testcase>
+</testsuite>
+<testsuite name="04-admin.spec.ts" timestamp="2026-11-30T01:07:32.534Z" hostname="chromium-desktop" tests="22" failures="0" skipped="0" time="28.155" errors="0">
+<testcase name="Login e logout do administrador (RF002, RF003) › [RF002] admin com e-mail e senha corretos entra no painel" classname="04-admin.spec.ts" time="1.155">
+</testcase>
+<testcase name="Login e logout do administrador (RF002, RF003) › [RF002] senha errada mostra erro genérico e não cria sessão" classname="04-admin.spec.ts" time="0.818">
+</testcase>
+<testcase name="Login e logout do administrador (RF002, RF003) › [RF002] e-mail inexistente mostra a MESMA mensagem (não revela quem tem conta)" classname="04-admin.spec.ts" time="0.832">
+</testcase>
+<testcase name="Login e logout do administrador (RF002, RF003) › [RF002] usuário comum (não admin) com senha certa NÃO entra e a sessão é encerrada" classname="04-admin.spec.ts" time="0.866">
+</testcase>
+<testcase name="Login e logout do administrador (RF002, RF003) › [RF002] abrir /admin/dashboard direto, sem login, volta para a tela de login" classname="04-admin.spec.ts" time="0.236">
+</testcase>
+<testcase name="Login e logout do administrador (RF002, RF003) › [RF002] campos de e-mail e senha são obrigatórios e a senha fica oculta" classname="04-admin.spec.ts" time="0.743">
+</testcase>
+<testcase name="Login e logout do administrador (RF002, RF003) › [RF003] &apos;Sair&apos; encerra a sessão e o painel deixa de abrir" classname="04-admin.spec.ts" time="1.813">
+</testcase>
+<testcase name="Login e logout do administrador (RF002, RF003) › [RF003] depois de sair, o botão Voltar não reabre o painel (sem cache)" classname="04-admin.spec.ts" time="1.243">
+</testcase>
+<testcase name="Gestão do catálogo pelo dono (RF023, RF024) › [RF023] cadastra produto com foto e ele aparece na loja com o preço certo" classname="04-admin.spec.ts" time="1.28">
+</testcase>
+<testcase name="Gestão do catálogo pelo dono (RF023, RF024) › [RF023] produto novo nasce disponível e aparece no catálogo do cliente" classname="04-admin.spec.ts" time="2.218">
+</testcase>
+<testcase name="Gestão do catálogo pelo dono (RF023, RF024) › [RF023] a foto enviada vai para o Storage" classname="04-admin.spec.ts" time="1.252">
+</testcase>
+<testcase name="Gestão do catálogo pelo dono (RF023, RF024) › [RF023] cadastra sem foto e a loja mostra o ícone no lugar" classname="04-admin.spec.ts" time="2.563">
+</testcase>
+<testcase name="Gestão do catálogo pelo dono (RF023, RF024) › [RF023] editar: muda nome e preço" classname="04-admin.spec.ts" time="1.55">
+</testcase>
+<testcase name="Gestão do catálogo pelo dono (RF023, RF024) › [RF023] editar com nova foto troca a imagem e apaga a antiga do Storage" classname="04-admin.spec.ts" time="1.568">
+</testcase>
+<testcase name="Gestão do catálogo pelo dono (RF023, RF024) › [RF024] &apos;Ocultar&apos; indisponibiliza o produto e &apos;Mostrar&apos; reativa" classname="04-admin.spec.ts" time="1.319">
+</testcase>
+<testcase name="Gestão do catálogo pelo dono (RF023, RF024) › remover: pede confirmação, apaga o produto e a foto" classname="04-admin.spec.ts" time="1.417">
+</testcase>
+<testcase name="Gestão do catálogo pelo dono (RF023, RF024) › [RF023] o servidor rejeita preço vazio mesmo se a validação do navegador for burlada" classname="04-admin.spec.ts" time="1.279">
+</testcase>
+<testcase name="Gestão do catálogo pelo dono (RF023, RF024) › [RF023] o servidor rejeita nome em branco mesmo burlando o navegador" classname="04-admin.spec.ts" time="1.266">
+</testcase>
+<testcase name="Gestão do catálogo pelo dono (RF023, RF024) › [RF023] arquivo de texto disfarçado de .jpg é recusado" classname="04-admin.spec.ts" time="1.272">
+</testcase>
+<testcase name="Gestão do catálogo pelo dono (RF023, RF024) › [RF023] após um erro de validação, o que o dono digitou NÃO some do formulário" classname="04-admin.spec.ts" time="1.349">
+</testcase>
+<testcase name="Gestão do catálogo pelo dono (RF023, RF024) › segurança: nome com HTML/script é exibido como texto e não executa (XSS)" classname="04-admin.spec.ts" time="2.104">
+</testcase>
+<testcase name="Banco protegido contra acesso direto (RLS) › visitante anônimo não consegue inserir, alterar nem apagar produtos pela API" classname="04-admin.spec.ts" time="0.012">
+</testcase>
+</testsuite>
+<testsuite name="05-nao-funcionais.spec.ts" timestamp="2026-11-30T01:07:32.534Z" hostname="chromium-desktop" tests="35" failures="0" skipped="0" time="27.766" errors="0">
+<testcase name="RNF002 - Tempo de carregamento (até 3 s) › [RNF002] /loja carrega em até 3 segundos" classname="05-nao-funcionais.spec.ts" time="0.274">
+<system-out>
+<![CDATA[      /loja: goto=127ms | DOMContentLoaded=64ms | load=123ms
+]]>
+</system-out>
+</testcase>
+<testcase name="RNF002 - Tempo de carregamento (até 3 s) › [RNF002] /loja/produtos carrega em até 3 segundos" classname="05-nao-funcionais.spec.ts" time="0.391">
+<system-out>
+<![CDATA[      /loja/produtos: goto=211ms | DOMContentLoaded=135ms | load=208ms
+]]>
+</system-out>
+</testcase>
+<testcase name="RNF002 - Tempo de carregamento (até 3 s) › [RNF002] /loja/sobre carrega em até 3 segundos" classname="05-nao-funcionais.spec.ts" time="0.399">
+<system-out>
+<![CDATA[      /loja/sobre: goto=154ms | DOMContentLoaded=97ms | load=151ms
+]]>
+</system-out>
+</testcase>
+<testcase name="RNF002 - Tempo de carregamento (até 3 s) › [RNF002] /loja/servicos carrega em até 3 segundos" classname="05-nao-funcionais.spec.ts" time="0.334">
+<system-out>
+<![CDATA[      /loja/servicos: goto=157ms | DOMContentLoaded=70ms | load=152ms
+]]>
+</system-out>
+</testcase>
+<testcase name="RNF002 - Tempo de carregamento (até 3 s) › [RNF002] /loja/contato carrega em até 3 segundos" classname="05-nao-funcionais.spec.ts" time="0.459">
+<system-out>
+<![CDATA[      /loja/contato: goto=211ms | DOMContentLoaded=142ms | load=208ms
+]]>
+</system-out>
+</testcase>
+<testcase name="RNF002 - Tempo de carregamento (até 3 s) › [RNF002] /admin carrega em até 3 segundos" classname="05-nao-funcionais.spec.ts" time="0.293">
+<system-out>
+<![CDATA[      /admin: goto=160ms | DOMContentLoaded=69ms | load=155ms
+]]>
+</system-out>
+</testcase>
+<testcase name="RNF006 - Responsividade › [RNF006] /loja sem rolagem horizontal em celular (360px)" classname="05-nao-funcionais.spec.ts" time="0.937">
+</testcase>
+<testcase name="RNF006 - Responsividade › [RNF006] /loja/produtos sem rolagem horizontal em celular (360px)" classname="05-nao-funcionais.spec.ts" time="1.01">
+</testcase>
+<testcase name="RNF006 - Responsividade › [RNF006] /loja/sobre sem rolagem horizontal em celular (360px)" classname="05-nao-funcionais.spec.ts" time="0.929">
+</testcase>
+<testcase name="RNF006 - Responsividade › [RNF006] /loja/servicos sem rolagem horizontal em celular (360px)" classname="05-nao-funcionais.spec.ts" time="0.917">
+</testcase>
+<testcase name="RNF006 - Responsividade › [RNF006] /loja/contato sem rolagem horizontal em celular (360px)" classname="05-nao-funcionais.spec.ts" time="0.93">
+</testcase>
+<testcase name="RNF006 - Responsividade › [RNF006] sacola (modal) cabe na tela em celular" classname="05-nao-funcionais.spec.ts" time="1.417">
+</testcase>
+<testcase name="RNF006 - Responsividade › [RNF006] painel admin sem rolagem horizontal em celular" classname="05-nao-funcionais.spec.ts" time="0.879">
+</testcase>
+<testcase name="RNF006 - Responsividade › [RNF006] /loja sem rolagem horizontal em tablet (768px)" classname="05-nao-funcionais.spec.ts" time="0.883">
+</testcase>
+<testcase name="RNF006 - Responsividade › [RNF006] /loja/produtos sem rolagem horizontal em tablet (768px)" classname="05-nao-funcionais.spec.ts" time="0.96">
+</testcase>
+<testcase name="RNF006 - Responsividade › [RNF006] /loja/sobre sem rolagem horizontal em tablet (768px)" classname="05-nao-funcionais.spec.ts" time="0.898">
+</testcase>
+<testcase name="RNF006 - Responsividade › [RNF006] /loja/servicos sem rolagem horizontal em tablet (768px)" classname="05-nao-funcionais.spec.ts" time="0.884">
+</testcase>
+<testcase name="RNF006 - Responsividade › [RNF006] /loja/contato sem rolagem horizontal em tablet (768px)" classname="05-nao-funcionais.spec.ts" time="0.848">
+</testcase>
+<testcase name="RNF006 - Responsividade › [RNF006] sacola (modal) cabe na tela em tablet" classname="05-nao-funcionais.spec.ts" time="1.343">
+</testcase>
+<testcase name="RNF006 - Responsividade › [RNF006] painel admin sem rolagem horizontal em tablet" classname="05-nao-funcionais.spec.ts" time="0.872">
+</testcase>
+<testcase name="RNF006 - Responsividade › [RNF006] /loja sem rolagem horizontal em desktop (1280px)" classname="05-nao-funcionais.spec.ts" time="0.826">
+</testcase>
+<testcase name="RNF006 - Responsividade › [RNF006] /loja/produtos sem rolagem horizontal em desktop (1280px)" classname="05-nao-funcionais.spec.ts" time="0.965">
+</testcase>
+<testcase name="RNF006 - Responsividade › [RNF006] /loja/sobre sem rolagem horizontal em desktop (1280px)" classname="05-nao-funcionais.spec.ts" time="0.836">
+</testcase>
+<testcase name="RNF006 - Responsividade › [RNF006] /loja/servicos sem rolagem horizontal em desktop (1280px)" classname="05-nao-funcionais.spec.ts" time="0.854">
+</testcase>
+<testcase name="RNF006 - Responsividade › [RNF006] /loja/contato sem rolagem horizontal em desktop (1280px)" classname="05-nao-funcionais.spec.ts" time="0.835">
+</testcase>
+<testcase name="RNF006 - Responsividade › [RNF006] sacola (modal) cabe na tela em desktop" classname="05-nao-funcionais.spec.ts" time="1.361">
+</testcase>
+<testcase name="RNF006 - Responsividade › [RNF006] painel admin sem rolagem horizontal em desktop" classname="05-nao-funcionais.spec.ts" time="0.957">
+</testcase>
+<testcase name="RNF006 - Responsividade › [RNF006] no celular o catálogo vira 1 coluna; no desktop, 4 colunas" classname="05-nao-funcionais.spec.ts" time="1.034">
+</testcase>
+<testcase name="RNF007 - Segurança da comunicação › [RNF007] força HTTPS futuro (HSTS) e demais cabeçalhos de segurança" classname="05-nao-funcionais.spec.ts" time="0.046">
+</testcase>
+<testcase name="RNF007 - Segurança da comunicação › [RNF007] páginas do admin nunca ficam em cache" classname="05-nao-funcionais.spec.ts" time="0.008">
+</testcase>
+<testcase name="RNF007 - Segurança da comunicação › [RNF007] o navegador nunca fala direto com o banco (só o servidor Next fala)" classname="05-nao-funcionais.spec.ts" time="1.653">
+</testcase>
+<testcase name="RNF007 - Segurança da comunicação › [RNF007] cookie de sessão do admin é HttpOnly, SameSite e Secure em produção" classname="05-nao-funcionais.spec.ts" time="0.836">
+</testcase>
+<testcase name="RNF003 - Proteção de senhas › [RNF003] a senha digitada nunca aparece em cookies, HTML, localStorage ou sessionStorage" classname="05-nao-funcionais.spec.ts" time="0.811">
+</testcase>
+<testcase name="RNF003 - Proteção de senhas › [RNF003] o campo de senha é do tipo password e a senha não vai na URL" classname="05-nao-funcionais.spec.ts" time="0.883">
+</testcase>
+<testcase name="RNF003 - Proteção de senhas › [RNF003] o código do projeto não guarda senhas (nem tabela de senhas no schema)" classname="05-nao-funcionais.spec.ts" time="0.004">
+</testcase>
+</testsuite>
+</testsuites>

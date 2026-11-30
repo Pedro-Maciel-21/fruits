@@ -1,9 +1,11 @@
 import { Suspense } from "react";
 import { redirect } from "next/navigation";
+import { connection } from "next/server";
 import { getAdmin } from "@/lib/auth";
 import PainelProdutos, { type ProdutoAdmin } from "./PainelProdutos";
 
 async function Painel() {
+  await connection(); // painel é sempre renderizado a cada pedido (depende da sessão), nunca pré-renderizado
   const admin = await getAdmin();
   if (!admin) redirect("/admin");
 
@@ -11,6 +13,8 @@ async function Painel() {
     .from("produtos")
     .select("id, nome, preco, imagem_url, ativo")
     .order("id");
+
+  if (error) console.error("[painel] Erro ao listar produtos:", error.code, error.message);
 
   const produtos: ProdutoAdmin[] = (data ?? []).map((p) => ({
     id: p.id,

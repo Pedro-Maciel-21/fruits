@@ -4,6 +4,7 @@ import { redirect } from "next/navigation";
 import { revalidatePath } from "next/cache";
 import { createClient } from "@/lib/supabase/server";
 import { getAdmin } from "@/lib/auth";
+import { BUCKET, MAX_IMG, caminhoNoBucket, detectarTipo, validarNome, validarPreco } from "@/lib/validacao";
 
 export interface Estado {
   erro?: string;
@@ -12,8 +13,6 @@ export interface Estado {
 
 const MSG_LOGIN = "E-mail ou senha incorretos.";
 const MSG_SESSAO = "Sessão expirada. Entre novamente.";
-const BUCKET = "produtos";
-const MAX_IMG = 2 * 1024 * 1024; // 2 MB
 
 // ---------------------------------------------------------------- LOGIN
 export async function login(_prev: Estado, formData: FormData): Promise<Estado> {
@@ -24,15 +23,30 @@ export async function login(_prev: Estado, formData: FormData): Promise<Estado> 
     return { erro: MSG_LOGIN };
   }
 
-  const supabase = await createClient();
+  // Em produção a tela mostra só a mensagem genérica; em desenvolvimento mostra o motivo real.
+  const detalhe = (m: string) => (process.env.NODE_ENV === "development" ? ` (detalhe: ${m})` : "");
+
+  let supabase;
+  try {
+    supabase = await createClient();
+  } catch (e) {
+    console.error("[login]", e instanceof Error ? e.message : e);
+    return { erro: "Servidor sem configuração do Supabase. Confira o .env.local." };
+  }
+
   const { error } = await supabase.auth.signInWithPassword({ email, password: senha });
-  if (error) return { erro: MSG_LOGIN };
+  if (error) {
+    console.error("[login] Supabase Auth:", error.status, error.code, error.message);
+    return { erro: MSG_LOGIN + detalhe(error.message) };
+  }
 
   // Logou, mas é admin? Se não for, derruba a sessão e responde igual (não revela nada).
-  const { data: ehAdmin } = await supabase.rpc("is_admin");
+  const { data: ehAdmin, error: erroAdmin } = await supabase.rpc("is_admin");
+  if (erroAdmin) console.error("[login] is_admin():", erroAdmin.code, erroAdmin.message);
   if (ehAdmin !== true) {
+    console.error("[login] Usuário autenticado, mas NÃO está na tabela public.admins.");
     await supabase.auth.signOut();
-    return { erro: MSG_LOGIN };
+    return { erro: MSG_LOGIN + detalhe(erroAdmin ? erroAdmin.message : "usuário não está na tabela admins") };
   }
 
   redirect("/admin/dashboard");
@@ -42,28 +56,6 @@ export async function logout() {
   const supabase = await createClient();
   await supabase.auth.signOut();
   redirect("/admin");
-}
-
-// ------------------------------------------------------------ IMAGENS
-function detectarTipo(bytes: Uint8Array): { mime: string; ext: string } | null {
-  const b = bytes;
-  if (b[0] === 0xff && b[1] === 0xd8 && b[2] === 0xff) return { mime: "image/jpeg", ext: "jpg" };
-  if (b[0] === 0x89 && b[1] === 0x50 && b[2] === 0x4e && b[3] === 0x47) return { mime: "image/png", ext: "png" };
-  if (
-    b[0] === 0x52 && b[1] === 0x49 && b[2] === 0x46 && b[3] === 0x46 &&
-    b[8] === 0x57 && b[9] === 0x45 && b[10] === 0x42 && b[11] === 0x50
-  ) return { mime: "image/webp", ext: "webp" };
-  return null;
-}
-
-/** Caminho do arquivo dentro do bucket, se a URL for do nosso Storage. */
-function caminhoNoBucket(url: string | null): string | null {
-  if (!url) return null;
-  const marca = `/storage/v1/object/public/${BUCKET}/`;
-  const i = url.indexOf(marca);
-  if (i === -1) return null;
-  const caminho = decodeURIComponent(url.slice(i + marca.length));
-  return caminho && !caminho.includes("..") ? caminho : null;
 }
 
 // ------------------------------------------------------------ PRODUTOS
@@ -77,15 +69,14 @@ export async function salvarProduto(_prev: Estado, formData: FormData): Promise<
   const id = idBruto ? Number(idBruto) : null;
   if (id !== null && !Number.isSafeInteger(id)) return { erro: "Produto inválido." };
 
-  // nome
-  const nome = String(formData.get("nome") ?? "").trim();
-  if (nome.length < 1 || nome.length > 80) return { erro: "O nome deve ter de 1 a 80 caracteres." };
+  // nome e preço (regras em src/lib/validacao.ts)
+  const nomeValidado = validarNome(formData.get("nome"));
+  if (nomeValidado.erro !== undefined) return { erro: nomeValidado.erro };
+  const nome = nomeValidado.valor;
 
-  // preço
-  const preco = Number(String(formData.get("preco") ?? "").replace(",", "."));
-  if (!Number.isFinite(preco) || preco < 0 || preco >= 100000) {
-    return { erro: "Informe um preço válido (ex: 7,50)." };
-  }
+  const precoValidado = validarPreco(formData.get("preco"));
+  if (precoValidado.erro !== undefined) return { erro: precoValidado.erro };
+  const preco = precoValidado.valor;
 
   const ativo = formData.get("ativo") === "on";
 
@@ -117,7 +108,7 @@ export async function salvarProduto(_prev: Estado, formData: FormData): Promise<
     imagemUrl = supabase.storage.from(BUCKET).getPublicUrl(caminhoNovo).data.publicUrl;
   }
 
-  const dados = { nome, preco: Math.round(preco * 100) / 100, imagem_url: imagemUrl, ativo };
+  const dados = { nome, preco, imagem_url: imagemUrl, ativo };
   const { error } =
     id === null
       ? await supabase.from("produtos").insert(dados)
