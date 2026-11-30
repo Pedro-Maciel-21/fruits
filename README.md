@@ -4,7 +4,7 @@ Projeto desenvolvido para a disciplina de **Engenharia de Software**, consistind
 
 ## 🔗 Links Importantes
 
-* **Protótipo no Figma:** [Acessar Protótipo no Figma](https://www.figma.com/design/blfoN4jIrqqdfyTWIizAKC/Fruits?node-id=138-338&t=b0VRMtnDia5Op9tl-0) *(consulte o arquivo `Link do Figma/Link` no repositório)*
+* **Protótipo no Figma:** [Acessar Protótipo no Figma](https://www.figma.com/design/blfoN4jIrqqdfyTWIizAKC/Fruits?node-id=138-338&t=b0VRMtnDia5Op9tl-0)
 
 * **Aplicação em Produção (Vercel):** [Acessar Sistema Online](COLE_AQUI_O_LINK_DA_VERCEL)
 
