@@ -142,10 +142,10 @@ npm run test:e2e
 
 * **Disciplina:** Engenharia de Software
 
-* **Docente:** *(Inserir nome da professora)*
+* **Docente:** *Carla Ilane Moreira Bezerra*
 
 * **Integrantes:**
 
-  * *Pedro Maciel*
+  * *Caio Livium Barros de Sousa*
 
-  * *Caio Livium*
+  * *Pedro Virgínio Maciel Alcântara Mendonça*
